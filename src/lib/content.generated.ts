@@ -149846,6 +149846,282 @@ export const CONTENT_ARTICLES: Article[] = [
     "type": "article"
   },
   {
+    "id": "2026-11-29-chungbuk-innovation-city-office-expenses",
+    "slug": "2026-11-29-chungbuk-innovation-city-office-expenses",
+    "title": "충북혁신도시 입주 지원, 임차료·대출이자 구간별 적용",
+    "summary": "기업·대학·연구소 등의 4분기 지원 신청은 12월 10일까지다. 월 200만원 한도와 구간별 지원율을 함께 확인해야 한다.",
+    "body": [
+      "충청북도가 충북혁신도시 입주기관을 대상으로 4분기 임차료 또는 시설 대출이자 지원 신청을 받는다. 신청은 12월 10일 오후 6시까지다.",
+      "임차료나 이자 지원의 월 한도는 200만원이다. 실제 지원액은 임차료나 대출원금의 구간별 비율과 예산에 따라 달라진다.",
+      "## 분할 적용되는 임차료 지원율",
+      "임차료의 100만원 이하 구간에는 80% 이내, 100만원 초과 200만원 이하 구간에는 70% 이내를 적용한다. 예를 들어 월세 150만원이 모두 인정되고 각 구간 최대 비율을 적용하면 100만원의 80%와 나머지 50만원의 70%를 더해 월 115만원이다. 비교할 수 있는 시설의 평균 임차료 범위, 예산에 따라 실제 지원액은 달라질 수 있다. 대출 이자는 원금 구간별 비율을 별도로 본다.",
+      "## 클러스터 안과 밖의 신청 조건",
+      "클러스터 부지 안에서는 입주 승인을 받아 실제 들어가 사업 중인 곳이 대상이다. 혁신도시 구역 내 클러스터 밖은 지자체와 양해각서를 맺고 사무공간에 입주한 곳인지 확인해야 한다. 입주 승인 후 5년이 경과하지 않은 등 공고의 요건을 충족해야 하며 이번 지원은 10~12월 발생분을 대상으로 한다.",
+      "방문·우편 접수처는 음성군 맹동면 장성로 128 충청북도 혁신도시발전과다. 우편은 12월 10일 우체국 소인까지 인정한다. 신청해야 할 비용 종류에 따라 임대차계약서·임차료 증빙 또는 이자 납부 증빙을 준비하면 된다.",
+      "## 출처 메모",
+      "- 기업마당 공식 공고 및 첨부: https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128144 - 사업기관 공고 및 접수 안내: https://www.chungbuk.go.kr/www/selectGosiPblancView.do?key=422&no=69759&pageUnit=10&pageIndex=1&searchCnd=all"
+    ],
+    "category": "industry",
+    "author": {
+      "name": "최은영",
+      "role": "국제부 기자"
+    },
+    "publishedAt": "2026-11-29T06:22:00Z",
+    "reporting": "desk",
+    "verificationNote": "기관 공고 상세와 첨부 원문에서 마감·지원 대상·제출 순서를 대조했다.",
+    "addedValue": "입지별 자격과 임차료 구간 계산을 사례로 설명해 전체 금액에 단일 비율을 곱하는 혼동을 줄였다.",
+    "sourceBasis": "primary",
+    "visualType": "ai-illustration",
+    "aiRole": [
+      "research-assist",
+      "draft-assist",
+      "image"
+    ],
+    "reviewedBy": "모두일보 독립 리뷰 담당",
+    "reviewedAt": "2026-11-29T06:11:00Z",
+    "reporterInsight": "월세 150만원을 모두 인정받아도 구간별 최대 지원율을 나누어 적용하므로 신청기관은 납부 증빙과 비교 임차료 기준을 먼저 대조해야 한다.",
+    "readerChecklist": [
+      "입주일·승인·MOU 확인",
+      "임대료·이자 납부 증빙 준비",
+      "방문·우편 접수"
+    ],
+    "imageUrl": "/stock/2026-11-29-chungbuk-innovation-city-office-expenses.jpg",
+    "imageCaption": "AI 생성 이미지. 실제 사진이 아닙니다.",
+    "tags": [
+      "\"충청북도\"",
+      "\"충북혁신도시\"",
+      "\"기업유치\"",
+      "\"임차료\"",
+      "\"대출이자\"",
+      "\"혁신도시클러스터\"",
+      "\"입주승인\"",
+      "\"지식산업센터\""
+    ],
+    "isBreaking": false,
+    "readCount": 0,
+    "type": "article"
+  },
+  {
+    "id": "2026-11-29-hwaseong-organic-farm-input-cap",
+    "slug": "2026-11-29-hwaseong-organic-farm-input-cap",
+    "title": "화성 유기농업자재 지원, 인증별 구입 한도 달라",
+    "summary": "화성시는 12월 31일까지 농지 관할 구청이나 읍·면에서 신청을 받는다. 총 구입비의 절반을 지원하는 사업이다.",
+    "body": [
+      "화성시가 2027년 유기농업자재와 녹비작물 종자 구입비 지원 신청을 12월 31일까지 받는다. 신청 장소는 농지가 있는 구청이나 읍·면 산업팀이다.",
+      "농업경영정보를 등록한 농업인과 농업법인이 대상이다. 시는 농자재와 종자 구입비의 일부를 지원하며, 같은 경작 면적이라도 농지의 인증 구분에 따라 자재 구입 한도가 다르다.",
+      "## 한도는 총 구입비 기준",
+      "자재와 원료의 한도는 1ha당 유기인증 200만원, 무농약인증 150만원, 일반 100만원이다. 보조율은 50%다. 유기인증 농지 1ha에서 지원 대상 자재를 200만원어치 사서 전액 인정될 경우 보조액은 100만원이다. 200만원 전부를 보조금으로 받는 구조가 아니므로 신청할 자재와 함께 자기부담액을 잡아야 한다.",
+      "공시 자재라도 상토는 지원하지 않는다. 녹비종자는 공고가 정한 품목별 면적 한도를 적용하고, 경영체 기준 품목별 최소 신청량은 20kg이다.",
+      "## 신청서와 토양검정 자료 확인",
+      "신청서와 개인정보 동의서, 서약서가 필요하다. 2026년 토양검정 결과가 없으면 공고에 따라 사업연도 상반기인 2027년 6월 30일까지 제출할 수 있다. 수단그라스 종자를 신청할 때는 인삼 경작 예정지 확인서가 필요하다. 일반 농가 중 2026년 이후 3년 이상 지원대상으로 선정된 곳은 친환경농업 의무교육 이수증과 인증전환계획서도 준비해야 한다.",
+      "## 출처 메모",
+      "- 기업마당 공식 공고 및 첨부: https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128169 - 사업기관 공고 및 접수 안내: https://www.hscity.go.kr/www/gosi/BD_selectGosiDetail.do?q_notAncmtSeCode=04&q_notAncmtMgtNo=152446"
+    ],
+    "category": "grants",
+    "author": {
+      "name": "김영환",
+      "role": "경제부 기자"
+    },
+    "publishedAt": "2026-11-29T06:22:00Z",
+    "reporting": "desk",
+    "verificationNote": "기관 공고 상세와 첨부 원문에서 마감·지원 대상·제출 순서를 대조했다.",
+    "addedValue": "인증별 총 구입 한도와 실제 보조액이 어떻게 달라지는지 한도를 적용한 예로 구분했다.",
+    "sourceBasis": "primary",
+    "visualType": "ai-illustration",
+    "aiRole": [
+      "research-assist",
+      "draft-assist",
+      "image"
+    ],
+    "reviewedBy": "모두일보 독립 리뷰 담당",
+    "reviewedAt": "2026-11-29T06:11:00Z",
+    "reporterInsight": "유기인증 1ha의 200만원은 자재 총구입비 기준이므로 농가는 절반인 최대 100만원을 보조금으로 계산하고 나머지 금액을 준비해야 한다.",
+    "readerChecklist": [
+      "농지 소재지 확인",
+      "인증 구분별 한도 계산",
+      "토양검정 결과 준비"
+    ],
+    "imageUrl": "/stock/2026-11-29-hwaseong-organic-farm-input-cap.jpg",
+    "imageCaption": "AI 생성 이미지. 실제 사진이 아닙니다.",
+    "tags": [
+      "\"유기농업자재\"",
+      "\"화성시\"",
+      "\"녹비작물\"",
+      "\"농업경영체\"",
+      "\"친환경농업\"",
+      "\"농자재\"",
+      "\"토양검정\"",
+      "\"무농약\""
+    ],
+    "isBreaking": false,
+    "readCount": 0,
+    "type": "article"
+  },
+  {
+    "id": "2026-11-29-jeonnam-gwangju-food-processing-sales-bands",
+    "slug": "2026-11-29-jeonnam-gwangju-food-processing-sales-bands",
+    "title": "전남광주 식품 가공시설 지원, 매출 구간 따라 사업 선택",
+    "summary": "2027년 제조·가공 시설 지원을 12월 10일 오후 6시까지 관할 시·구·군에서 받는다. 임차 부지는 잔여기간 요건이 붙는다.",
+    "body": [
+      "전남광주통합특별시가 2027년 농식품 제조·가공 통합지원 사업의 신청을 12월 10일 오후 6시까지 받는다. 시·구·군 농식품유통 담당 부서에 방문해야 하며 우편과 이메일 접수는 받지 않는다.",
+      "## 지난해 매출로 신청할 사업을 확인",
+      "전년도 연매출이 5000만원 이상 3억원 미만이면 강소기업 경쟁력 강화 유형을 검토할 수 있다. 인프라 구축 사업의 매출 구간은 3억원 이상 120억원 이하다. 지역특화자원 육성과 농촌융복합 인증경영체 강화는 각각 별도 자격을 둔다. 사업을 고를 때 올해 예상 매출이 아니라 공고가 요구하는 전년도 연매출로 판단해야 한다.",
+      "공고일 전에 해당 지역에서 영업등록증을 받고 운영 실적이 1년 이상인 법인 또는 개인이 기본 대상이다. 법인은 총출자금 5000만원 이상 요건도 확인해야 한다.",
+      "## 시설 임차료와 운영비는 지원 범위 밖",
+      "사업 신청 명의로 사업 부지를 소유하거나 임차해야 한다. 임차했다면 잔여기간이 10년 이상이어야 한다. 공고가 정한 사업비 자부담률은 30%이며 원료비와 인건비 등 운영비, 시설 임대료, 부지 매입비는 지원 대상에서 제외된다. 공장 신축이나 증축을 계획한다면 자부담금만 확인할 것이 아니라 착공을 위한 인허가와 부지 사용이 가능한지도 관할 부서에서 미리 확인해야 한다.",
+      "## 출처 메모",
+      "- 기업마당 공식 공고 및 첨부: https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128151 - 사업기관 공고 및 접수 안내: https://sido.jeonnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchDetail&flag=gosiGL&svp=Y&sido=&sno=48528&gosiGbn=A"
+    ],
+    "category": "industry",
+    "author": {
+      "name": "최은영",
+      "role": "국제부 기자"
+    },
+    "publishedAt": "2026-11-29T06:22:00Z",
+    "reporting": "desk",
+    "verificationNote": "기관 공고 상세와 첨부 원문에서 마감·지원 대상·제출 순서를 대조했다.",
+    "addedValue": "두 세부 사업의 매출 경계와 임차 시설의 잔여기간 여부를 비교했다.",
+    "sourceBasis": "primary",
+    "visualType": "ai-illustration",
+    "aiRole": [
+      "research-assist",
+      "draft-assist",
+      "image"
+    ],
+    "reviewedBy": "모두일보 독립 리뷰 담당",
+    "reviewedAt": "2026-11-29T06:11:00Z",
+    "reporterInsight": "전년도 매출 3억원부터는 강소기업 유형의 매출 범위를 벗어나므로 업체는 인프라 유형 여부와 임차계약 잔여 10년을 먼저 점검해야 한다.",
+    "readerChecklist": [
+      "영업등록과 운영 기간 확인",
+      "연매출로 지원 유형 선택",
+      "부지 증빙 후 방문"
+    ],
+    "imageUrl": "/stock/2026-11-29-jeonnam-gwangju-food-processing-sales-bands.jpg",
+    "imageCaption": "AI 생성 이미지. 실제 사진이 아닙니다.",
+    "tags": [
+      "\"전남광주통합특별시\"",
+      "\"농식품\"",
+      "\"제조가공\"",
+      "\"시설투자\"",
+      "\"연매출\"",
+      "\"농촌융복합\"",
+      "\"인프라\"",
+      "\"자부담\""
+    ],
+    "isBreaking": false,
+    "readCount": 0,
+    "type": "article"
+  },
+  {
+    "id": "2026-11-29-wonju-veterans-care-workers-qualification",
+    "slug": "2026-11-29-wonju-veterans-care-workers-qualification",
+    "title": "원주보훈요양원 정규 요양보호직 8명, 고용24 지원은 접수 제외",
+    "summary": "12월 14일 오전 10시까지 방문·우편·이메일로 받는다. 요양보호사 시험 합격자는 임용 전까지 자격증을 내야 한다.",
+    "body": [
+      "한국보훈복지의료공단 원주보훈요양원이 정규직 요양보호직 8명을 모집한다. 공고는 12월 14일 오전 10시까지 방문·우편·이메일로 서류를 받는다. 고용24를 통한 지원은 정식 접수로 인정하지 않는다.",
+      "## 시험에 합격해도 임용 전에는 자격증 필요",
+      "요양보호사 자격증을 갖추고 3교대 근무를 할 수 있어야 한다. 시험 합격증 소지자도 지원할 수 있으나 최초 임용예정일 전까지 자격증을 제출해야 한다. 공단 인사규정의 만 60세 정년을 초과하지 않아야 한다. 정규직 채용에는 3개월 수습이 적용된다. 공고의 근무표 예시는 주간·저녁·야간으로 나뉘므로 지원 전에 야간을 포함한 교대 근무가 가능한지 확인할 필요가 있다.",
+      "## 우편은 발송일보다 도착 시각",
+      "방문·우편 주소는 강원 원주시 혁신로 249 원주보훈요양원이다. 방문은 평일 오전 8시 30분부터 오후 5시 30분까지 가능하되 마지막 날은 오전 10시 마감이다. 우편이나 이메일도 그 시각까지 요양원이나 담당 메일에 도착해야 한다. 공고는 블라인드 채용 방식에 맞춰 증명서에 드러나는 사진·학력·성별·출신지 등을 가리고 제출하도록 했다. 지원자가 전자파일을 보낼 때는 신청서와 필요한 증빙이 함께 첨부됐는지 마지막으로 확인하는 편이 좋다.",
+      "## 출처 메모",
+      "- 잡알리오 채용 공시: https://job.alio.go.kr/recruitview.do?idx=307553 - 기관 채용공고 원문: https://www.alio.go.kr/download/download.json?fileNo=3090855 - 기관 채용 안내: https://www.bohun.or.kr/wjcare/na/ntt/selectNttInfo.do?mi=35524&bbsId=1314&bbsSysId=wjcare&nttSn=191742"
+    ],
+    "category": "labor",
+    "author": {
+      "name": "유승현",
+      "role": "사회부 기자"
+    },
+    "publishedAt": "2026-11-29T06:22:00Z",
+    "reporting": "desk",
+    "verificationNote": "기관 공고 상세와 첨부 원문에서 마감·지원 대상·제출 순서를 대조했다.",
+    "addedValue": "공고 검색과 정식 서류 접수창구를 분리하고 시험 합격자의 자격증 제출 시점을 짚었다.",
+    "sourceBasis": "primary",
+    "visualType": "ai-illustration",
+    "aiRole": [
+      "research-assist",
+      "draft-assist",
+      "image"
+    ],
+    "reviewedBy": "모두일보 독립 리뷰 담당",
+    "reviewedAt": "2026-11-29T06:11:00Z",
+    "reporterInsight": "시험 합격증으로 원서를 낼 수 있으므로 지원자는 공식 이메일이나 방문·우편으로 12월 14일 오전 10시까지 접수하고 최초 임용예정일 전 자격증을 준비해야 한다.",
+    "readerChecklist": [
+      "3교대 근무 가능 여부 확인",
+      "임용 전 자격증 제출 계획",
+      "방문·우편·이메일 도착 확인"
+    ],
+    "imageUrl": "/stock/2026-11-29-wonju-veterans-care-workers-qualification.jpg",
+    "imageCaption": "AI 생성 이미지. 실제 사진이 아닙니다.",
+    "tags": [
+      "\"원주보훈요양원\"",
+      "\"한국보훈복지의료공단\"",
+      "\"요양보호사\"",
+      "\"채용\"",
+      "\"정규직\"",
+      "\"고용24\"",
+      "\"3교대\"",
+      "\"입사지원\""
+    ],
+    "isBreaking": false,
+    "readCount": 0,
+    "type": "article"
+  },
+  {
+    "id": "2026-11-29-yeongju-red-cross-hospital-openings",
+    "slug": "2026-11-29-yeongju-red-cross-hospital-openings",
+    "title": "영주적십자병원 43명 채용, 간호사 졸업예정자도 지원 가능",
+    "summary": "정규직 41명과 육아휴직 대체 2명을 뽑는다. 응시 접수는 12월 14일 오전 10시에 마감한다.",
+    "body": [
+      "영주적십자병원이 간호사와 간호조무사, 사무보조원 등을 공개 채용한다. 43명 가운데 정규직이 41명, 육아휴직 대체가 2명이다. 원서는 12월 14일 오전 10시까지 받는다.",
+      "공고상 정규 간호직 간호사는 26명이다. 기존 면허 소지자 외에도 2027년 간호사 국가시험에 응시할 수 있는 졸업예정자가 지원할 수 있다.",
+      "## 졸업예정자는 면허를 딴 뒤 임용",
+      "간호사 지원자는 3교대 근무가 가능해야 한다. 졸업예정자는 재학증명서나 졸업예정증명서를 제출하고 면허를 취득한 뒤 임용된다. 간호직은 최초 임용예정일부터 1년 안에 순차 임용한다고 병원은 안내했다. 면허를 이미 갖춘 사람과 졸업예정자의 제출 서류가 다르므로 자신의 조건을 공고의 제출 목록과 맞춰야 한다.",
+      "## 방문 접수는 조리사 지원자에게만 해당",
+      "원서는 대한적십자사 채용 사이트에서 작성한다. 조리사는 온라인 접수 외에 영주적십자병원 3층 총무팀에 방문해 접수할 수 있다. 방문은 주말과 공휴일에 받지 않으며 12월 14일 오전 10시까지 도착한 원서가 대상이다. 육아휴직 대체는 원무팀 사무보조원과 간호조무사 각 한 명으로, 사무보조는 2027년 1월 1일, 간호조무사는 3월 1일 시작 예정으로 계약기간이 다르다.",
+      "## 출처 메모",
+      "- 잡알리오 채용 공시: https://job.alio.go.kr/recruitview.do?idx=307565 - 기관 채용공고 원문: https://www.alio.go.kr/download/download.json?fileNo=3090910 - 기관 채용 안내: https://www.redcross.or.kr/redrecruit/"
+    ],
+    "category": "labor",
+    "author": {
+      "name": "유승현",
+      "role": "사회부 기자"
+    },
+    "publishedAt": "2026-11-29T06:23:00Z",
+    "reporting": "desk",
+    "verificationNote": "기관 공고 상세와 첨부 원문에서 마감·지원 대상·제출 순서를 대조했다.",
+    "addedValue": "정규·대체직 숫자와 간호사 면허 취득 시점을 분리하고 직종별 접수 차이를 정리했다.",
+    "sourceBasis": "primary",
+    "visualType": "ai-illustration",
+    "aiRole": [
+      "research-assist",
+      "draft-assist",
+      "image"
+    ],
+    "reviewedBy": "모두일보 독립 리뷰 담당",
+    "reviewedAt": "2026-11-29T06:11:00Z",
+    "reporterInsight": "국가시험을 앞둔 졸업예정자는 일반 간호직 26명 모집에 지원하면서 재학증명서나 졸업예정증명서를 제출하고 면허 취득 뒤 임용 일정을 확인해야 한다.",
+    "readerChecklist": [
+      "직종별 자격증 확인",
+      "졸업예정 증명 준비",
+      "조리사 방문 접수 조건 확인"
+    ],
+    "imageUrl": "/stock/2026-11-29-yeongju-red-cross-hospital-openings.jpg",
+    "imageCaption": "AI 생성 이미지. 실제 사진이 아닙니다.",
+    "tags": [
+      "\"대한적십자사\"",
+      "\"영주적십자병원\"",
+      "\"간호사\"",
+      "\"채용\"",
+      "\"육아휴직대체\"",
+      "\"조리사\"",
+      "\"정규직\"",
+      "\"보건의료\""
+    ],
+    "isBreaking": false,
+    "readCount": 0,
+    "type": "article"
+  },
+  {
     "id": "keco-small-business-esg-support-2026",
     "slug": "keco-small-business-esg-support-2026",
     "title": "한국환경공단 ESG 지원 5개사 내외…400만원 이내 컨설팅·평가, 물기업 가점",
