@@ -149902,6 +149902,224 @@ export const CONTENT_ARTICLES: Article[] = [
     "type": "article"
   },
   {
+    "id": "2026-11-29-geoje-young-fishery-settlement-years",
+    "slug": "2026-11-29-geoje-young-fishery-settlement-years",
+    "title": "거제 청년어업인 정착 지원, 등록 시점 따라 월 90만~110만원",
+    "summary": "거제에서 수산업을 시작했거나 창업을 준비하는 청년이 대상이다. 신청은 12월 10일까지 시청 방문 접수다.",
+    "body": [
+      "거제시는 2027년 청년어촌 정착지원 사업에 참여할 청년어업인 등의 신청을 12월 10일까지 받는다. 시청 어촌발전과 어촌활력팀 방문 접수다.",
+      "공고는 사업 시행연도 기준 만 18세 이상 40세 미만의 수산업 경영 3년 이하 청년을 기본 대상으로 둔다. 거제에 수산업 경영기반을 두고 주민등록과 실제 거주 요건을 갖춰야 한다. 병역을 이행한 사람은 복무기간에 따라 연령 상한을 최대 3세 연장할 수 있다.",
+      "## 어업 경력은 가장 이른 날짜로 계산",
+      "어업·양식업은 면허·허가 취득일, 어업경영체 등록일, 사업자등록일 등 확인 가능한 날짜 중 가장 이른 날을 기준으로 경력을 계산한다. 수산물 가공·유통업은 사업자등록 등 공고가 정한 증빙으로 본다. 어업·양식 또는 수산물 가공·유통 창업을 준비하는 사람은 해당 분야 교육 8시간 이수 여부를 확인해야 한다.",
+      "## 연차별 지급액과 월별 정산을 함께 확인",
+      "공고의 월 지원 기준은 1년차 110만원, 2년차 100만원, 3년차 90만원이다. 예산 범위에서 지급하며 선정 뒤 별도 계좌와 체크카드로 집행하고 매월 사업추진실적보고서와 사용내역서를 낸다. 월 지원액만 보고 계획을 세우기보다 사용 가능한 경영비와 증빙 가능한 지출인지도 검토해야 한다. 제출할 사업계획서와 주소 이력이 포함된 주민등록 서류를 공고의 업종별 목록과 맞춰 준비할 필요가 있다.",
+      "## 출처 메모",
+      "- 기업마당 공식 공고 및 첨부: https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128173 - 사업기관 공고 및 접수 안내: https://www.geoje.go.kr/index.geoje?menuCd=DOM_000008902001002001&m=D&idx=71373&startPage=1&searchType=&keyword=&DEP_NM=&NOT_ANCMT_SJ=&NOT_ANCMT_CN="
+    ],
+    "category": "startup",
+    "author": {
+      "name": "남동균",
+      "role": "문화·스포츠부 기자"
+    },
+    "publishedAt": "2026-11-29T06:28:00Z",
+    "reporting": "desk",
+    "verificationNote": "기관 공고 상세와 첨부 원문에서 마감·지원 대상·제출 순서를 대조했다.",
+    "addedValue": "면허와 등록일 중 이른 날짜를 보는 경력 산정 방식과 지급·정산 조건을 풀었다.",
+    "sourceBasis": "primary",
+    "visualType": "ai-illustration",
+    "aiRole": [
+      "research-assist",
+      "draft-assist",
+      "image"
+    ],
+    "reviewedBy": "모두일보 독립 리뷰 담당",
+    "reviewedAt": "2026-11-29T06:13:00Z",
+    "reporterInsight": "면허 취득일이나 경영체·사업자 등록일 가운데 가장 앞선 날이 어업 경력의 기준이므로 신청자는 세 증빙을 대조한 뒤 월 지원액과 사용 조건을 확인해야 한다.",
+    "readerChecklist": [
+      "사업 경력 기준일 확인",
+      "주소·경영기반 증빙",
+      "시청 어촌활력팀 방문"
+    ],
+    "imageUrl": "/stock/2026-11-29-geoje-young-fishery-settlement-years.jpg",
+    "imageCaption": "AI 생성 이미지. 실제 사진이 아닙니다.",
+    "tags": [
+      "\"거제시\"",
+      "\"청년어업인\"",
+      "\"청년어촌정착\"",
+      "\"귀어\"",
+      "\"수산업\"",
+      "\"어업경영체\"",
+      "\"양식업\"",
+      "\"정착지원\""
+    ],
+    "isBreaking": false,
+    "readCount": 0,
+    "type": "article"
+  },
+  {
+    "id": "2026-11-29-gimhae-museum-gaya-exhibition-qualification",
+    "slug": "2026-11-29-gimhae-museum-gaya-exhibition-qualification",
+    "title": "김해박물관 가야 특별전 입찰, 전시물 직접생산 확인 필요",
+    "summary": "3억5000만원 규모의 전시 연출·설치 사업이다. 12월 11일 오전 10시까지 제안서와 가격입찰서를 모두 제출해야 한다.",
+    "body": [
+      "조달청이 국립김해박물관의 2027년 가야 특별전 전시 연출과 설계, 제작·설치 입찰을 공고했다. 공고문상 사업금액은 부가세를 포함해 3억5000만원이며 납품 기한은 2027년 10월 25일이다.",
+      "## 직접생산 확인은 같은 세부품명으로",
+      "나라장터에 실물모형및전시물(6010989901)을 제조물품으로 등록하고 같은 품명의 직접생산확인증명서를 갖춰야 한다. 증명서는 12월 10일까지 발급된 것으로 유효해야 하며 중소기업제품 공공구매종합정보망에서 확인되어야 한다. 공고는 중소기업·소상공인 확인서 및 실내건축공사업(업종코드 4990) 입찰 참가 등록 요건도 둔다. 공동계약은 공동이행과 분담이행 모두 가능하고, 대표사를 포함한 구성 한도는 다섯 곳이다. 공동이행은 구성사 모두 공고에 적힌 제조물품 등록, 기업 확인서, 직접생산 확인서, 실내건축공사업 등록 요건을 갖춰야 하며 업체별 최소 지분율은 10%다. 분담이행 대표사는 앞의 세 가지를 갖춘 실물모형·전시물 업체로 분담 비율이 가장 높아야 한다.",
+      "## 제안서 파일을 먼저 준비해야",
+      "입찰 참가 등록과 공동수급협정서 제출은 12월 10일 오후 6시까지다. 나라장터 제안서와 가격입찰서는 12월 9일 오전 10시부터 11일 오전 10시까지 받는다. 제안서를 최종 제출해야 가격입찰서를 낼 수 있고 두 문서 중 하나라도 빠지면 입찰이 무효다. 제안서류는 PDF로 제출하고 전체 용량은 300MB를 넘길 수 없다. 제안서 평가에서 85점 이상을 받은 업체의 가격이 개찰 대상이다.",
+      "## 출처 메모",
+      "- 나라장터 공고: https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01857885&bidPbancOrd=000 - 발주기관 입찰공고문 PDF: https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01857885&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01 - 발주기관 제안요청서: https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01857885&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01"
+    ],
+    "category": "bids",
+    "author": {
+      "name": "서영호",
+      "role": "공공입찰 전담기자"
+    },
+    "publishedAt": "2026-11-29T06:28:00Z",
+    "reporting": "desk",
+    "verificationNote": "기관 공고 상세와 첨부 원문에서 마감·지원 대상·제출 순서를 대조했다.",
+    "addedValue": "단독·공동 참가 시 직접생산 증명과 전자 제출 순서를 분리해 정리했다.",
+    "sourceBasis": "primary",
+    "visualType": "ai-illustration",
+    "aiRole": [
+      "research-assist",
+      "draft-assist",
+      "image"
+    ],
+    "reviewedBy": "모두일보 독립 리뷰 담당",
+    "reviewedAt": "2026-11-29T06:16:00Z",
+    "reporterInsight": "공동이행 구성사는 네 가지 자격을 각각 갖춰야 하므로 대표사는 협정서를 내기 전에 각 업체의 실내건축공사업 등록과 직접생산확인증명서의 유효 여부를 확인해야 한다.",
+    "readerChecklist": [
+      "전시물 세부품명 등록 확인",
+      "공동수급 협정 필요 여부 점검",
+      "제안서 뒤 가격 제출"
+    ],
+    "imageUrl": "/stock/2026-11-29-gimhae-museum-gaya-exhibition-qualification.jpg",
+    "imageCaption": "AI 생성 이미지. 실제 사진이 아닙니다.",
+    "tags": [
+      "\"국립김해박물관\"",
+      "\"가야\"",
+      "\"전시연출\"",
+      "\"전시물\"",
+      "\"직접생산\"",
+      "\"나라장터\"",
+      "\"공동수급\"",
+      "\"입찰\""
+    ],
+    "isBreaking": false,
+    "readCount": 0,
+    "type": "article"
+  },
+  {
+    "id": "2026-11-29-goheung-central-asia-distribution-evidence",
+    "slug": "2026-11-29-goheung-central-asia-distribution-evidence",
+    "title": "고흥 농수산물 중앙아시아 판촉, 현지 유통망 증빙이 관건",
+    "summary": "고흥군 농수산물 제조·가공업체가 대상이다. 현지 파트너 계약이 예정된 업체도 거래의향서 등으로 신청할 수 있다.",
+    "body": [
+      "고흥군이 내년 우즈베키스탄 또는 카자흐스탄의 주요 소비도시에서 농수산물 홍보·판촉을 맡을 지역 제조·가공업체를 모집한다. 접수는 12월 4일 오후 6시까지 고흥군 농업정책과 방문 또는 우편으로 받는다. 우편은 마감 시각까지 도착해야 한다.",
+      "현지 거래 계약을 이미 맺은 업체뿐 아니라 행사 기간에 체결할 가능성을 입증하는 업체도 신청 대상이 될 수 있다.",
+      "## 거래의향서와 수출실적은 목적이 다르다",
+      "현지 유통망을 확보한 업체는 계약서나 업무협약서, 납품·입점 확인서 등을 준비한다. 아직 협의 중이라면 현지 유통업체 명의 거래의향서나 협의확인서 등 구체적인 증빙을 낸다. 이들 문서는 신청 때 현지 유통망을 확인하는 자료다. 사업 후 성과에는 실제 중앙아시아로 수출한 고흥 농수산물만 인정하며, 계약서와 거래의향서 만으로 실제 수출을 증명할 수는 없다.",
+      "## 판촉 비용과 출장 경비는 구분",
+      "공고상 사업비는 3000만원으로 내년 예산과 심의 결과에 따라 조정될 수 있다. 행사장 임차비는 확정 지원금의 40% 이내, 판촉 인건비는 30% 이내이면서 1인당 하루 미화 100달러 이내다. 시식품 구매비는 10% 이내다. 항공료와 숙박비, 차량 임차비는 지원 대상에서 제외된다. 사업계획서 양식은 확정 지원금의 300% 이상을 수출 목표로 적고 실적을 증명할 방법을 제시하도록 한다. 인정기간은 행사 시작 60일 전부터 종료 후 4개월까지다. 판매·선적 뒤 실제 거래를 입증할 자료를 어떻게 받을지도 준비할 필요가 있다.",
+      "## 출처 메모",
+      "- 기업마당 공식 공고 및 첨부: https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128162 - 사업기관 공고 및 접수 안내: https://www.goheung.go.kr/contentsView.do?pageId=www99&action=V&seq=41625"
+    ],
+    "category": "deals",
+    "author": {
+      "name": "김영환",
+      "role": "경제부 기자"
+    },
+    "publishedAt": "2026-11-29T06:28:00Z",
+    "reporting": "desk",
+    "verificationNote": "기관 공고 상세와 첨부 원문에서 마감·지원 대상·제출 순서를 대조했다.",
+    "addedValue": "신청 때 유통망을 증명하는 서류와 정산 때 실제 수출을 입증하는 서류를 분리했다.",
+    "sourceBasis": "primary",
+    "visualType": "ai-illustration",
+    "aiRole": [
+      "research-assist",
+      "draft-assist",
+      "image"
+    ],
+    "reviewedBy": "모두일보 독립 리뷰 담당",
+    "reviewedAt": "2026-11-29T06:16:00Z",
+    "reporterInsight": "현지 유통업체의 거래의향서는 신청 자격을 뒷받침하므로 업체는 사업계획서에 수출 목표를 적고 인정기간 안의 실제 선적과 거래를 입증할 자료도 따로 준비해야 한다.",
+    "readerChecklist": [
+      "현지 파트너 증빙 준비",
+      "판촉비·출장비 분리",
+      "12월 4일 18시 도착"
+    ],
+    "imageUrl": "/stock/2026-11-29-goheung-central-asia-distribution-evidence.jpg",
+    "imageCaption": "AI 생성 이미지. 실제 사진이 아닙니다.",
+    "tags": [
+      "\"고흥군\"",
+      "\"중앙아시아\"",
+      "\"농수산물\"",
+      "\"해외판촉\"",
+      "\"현지유통\"",
+      "\"수출실적\"",
+      "\"수출신고필증\"",
+      "\"거래의향서\""
+    ],
+    "isBreaking": false,
+    "readCount": 0,
+    "type": "article"
+  },
+  {
+    "id": "2026-11-29-gumi-facility-loan-outstanding-balance",
+    "slug": "2026-11-29-gumi-facility-loan-outstanding-balance",
+    "title": "구미 제조업 시설자금 융자, 계약금 빼고 잔금 기준",
+    "summary": "12월 신청은 1일부터 7일까지다. 시설 투자 잔액의 75% 이내에서 일반 5억원, 우대 7억원까지 추천할 수 있다.",
+    "body": [
+      "구미시가 관내 시설에 투자하는 중소 제조업체의 12월 시설자금 융자 신청을 12월 1일부터 7일까지 받을 예정이다. 업체가 협약은행에 대출 가능 여부를 먼저 확인하고 구미시 기업지원IT포털에 신청하는 방식이다. 시는 접수 기간에 해당 안내 게시물의 신청 버튼을 활성화한다고 안내했다.",
+      "## 이미 낸 계약금과 중도금은 제외",
+      "융자추천 한도는 계약금액에서 이미 지급한 계약금과 중도금 등을 빼고 남은 시설 투자금의 75% 이내다. 일반 한도는 최대 5억원이다. 최근 2년 이내 다른 시·군에서 이전한 업체, 농공단지 입주업체, 국내복귀기업, 구미시와 신규 양해각서를 맺은 기업에는 최대 7억원의 추천 한도가 적용된다. 가령 인정되는 계약액이 4억원이고 1억원을 먼저 냈다면, 잔액 3억원의 75%인 2억2500만원이 비율상 한도다. 실제 추천과 대출액은 자격, 투자 증빙, 은행 심사에 따라 달라질 수 있다.",
+      "## 추천을 받은 뒤에도 은행 심사",
+      "시는 협약은행 신규대출의 이자를 3년간 일부 지원한다. 일반 이자지원율은 2.5%다. 대표자를 포함한 근로자의 80% 이상이 구미시에 주소를 두면 4% 우대율을 적용한다. 실제 대출금리가 해당 지원율보다 낮으면 실제 금리까지만 지원한다. 7억원 추천한도와 이자지원 우대는 기준이 다르므로 각각 확인해야 한다. 융자는 추천일부터 180일 이내 실행하는 것이 원칙이다. 구미에 본사나 사업장이 있고 관내 시설에 투자하더라도 공장등록 또는 창업기업의 공장설립 인·허가 요건이 적용된다. 설비 목록과 계약서, 이미 지급한 내역을 은행 상담에 가져가면 남은 소요액을 구분할 수 있다.",
+      "## 출처 메모",
+      "- 기업마당 공식 공고 및 첨부: https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128167 - 사업기관 공고 및 접수 안내: https://www.gumi.go.kr/biz/portal/sprt/selectSprt.do?sprtSn=809&searchGbn1=&searchGbn2=&searchKeyword=&pageIndex=1"
+    ],
+    "category": "grants",
+    "author": {
+      "name": "김영환",
+      "role": "경제부 기자"
+    },
+    "publishedAt": "2026-11-29T06:28:00Z",
+    "reporting": "desk",
+    "verificationNote": "기관 공고 상세와 첨부 원문에서 마감·지원 대상·제출 순서를 대조했다.",
+    "addedValue": "이미 낸 돈을 뺀 잔액으로 추천 한도를 계산하고 은행의 별도 대출 심사와 연결했다.",
+    "sourceBasis": "primary",
+    "visualType": "ai-illustration",
+    "aiRole": [
+      "research-assist",
+      "draft-assist",
+      "image"
+    ],
+    "reviewedBy": "모두일보 독립 리뷰 담당",
+    "reviewedAt": "2026-11-29T06:16:00Z",
+    "reporterInsight": "7억원 융자추천과 4% 이자지원의 적용 기준이 다르므로 기업은 시설투자 잔액을 계산하고 협약은행과 상담한 뒤 포털에서 해당 우대에 필요한 증빙을 각각 제출해야 한다.",
+    "readerChecklist": [
+      "협약은행 사전 협의",
+      "지급한 계약금·중도금 구분",
+      "기업지원포털 제출"
+    ],
+    "imageUrl": "/stock/2026-11-29-gumi-facility-loan-outstanding-balance.jpg",
+    "imageCaption": "AI 생성 이미지. 실제 사진이 아닙니다.",
+    "tags": [
+      "\"구미시\"",
+      "\"시설자금\"",
+      "\"제조업\"",
+      "\"융자\"",
+      "\"이차보전\"",
+      "\"협약은행\"",
+      "\"시설투자\"",
+      "\"중소기업\""
+    ],
+    "isBreaking": false,
+    "readCount": 0,
+    "type": "article"
+  },
+  {
     "id": "2026-11-29-hwaseong-organic-farm-input-cap",
     "slug": "2026-11-29-hwaseong-organic-farm-input-cap",
     "title": "화성 유기농업자재 지원, 인증별 구입 한도 달라",
@@ -150007,6 +150225,172 @@ export const CONTENT_ARTICLES: Article[] = [
       "\"농촌융복합\"",
       "\"인프라\"",
       "\"자부담\""
+    ],
+    "isBreaking": false,
+    "readCount": 0,
+    "type": "article"
+  },
+  {
+    "id": "2026-11-29-kotra-overseas-branch-evaluation-tender",
+    "slug": "2026-11-29-kotra-overseas-branch-evaluation-tender",
+    "title": "코트라 해외지사화 평가 용역, 책임자가 직접 발표해야",
+    "summary": "사업예산 4300만원의 제한경쟁 입찰이다. 참가 등록은 12월 7일 오후 6시, 투찰은 12월 8일 오전 10시에 마감한다.",
+    "body": [
+      "대한무역투자진흥공사(코트라)가 2027년 해외지사화사업 참여기업 선정평가를 위탁할 업체를 찾는다. 사업예산은 부가가치세를 포함해 4300만원이다.",
+      "전자입찰은 12월 3일 오전 10시에 열고 12월 8일 오전 10시에 마감한다. 이와 별개로 참가자격 등록은 12월 7일 오후 6시까지 마쳐야 한다.",
+      "## 기술제안서를 제출해야 가격을 낼 수 있어",
+      "제안서와 가격입찰서를 모두 나라장터에서 전자 제출한다. 기술제안서를 최종 제출한 뒤 가격을 투찰할 수 있으며 둘 중 하나라도 완료되지 않으면 입찰이 무효다. 정성제안서와 정량제안서, 정성참고자료, 발표자료, 기타서류는 공고 안내대로 PDF 파일 다섯 가지로 나눈다.",
+      "소기업·소상공인·벤처기업·창업기업 등이 대상이며 공고가 인정하는 비영리법인도 참여할 수 있다. 공동수급과 하도급은 허용하지 않는다.",
+      "## 서류심사를 통과하면 책임자가 발표",
+      "공고상 평가회는 서류심사를 통과한 업체에 통보하며 12월 16일 오전 코트라 본사에서 열릴 예정이다. 제안서에 적은 용역책임자가 공고일 전날까지 제안사에 재직해야 하고, 나라장터에 등록한 발표자도 일치해야 한다. 요건을 충족하지 못하면 발표 대신 서면평가 대상으로 처리될 수 있다. 발표를 준비할 업체는 제안서의 책임자 이름과 포털 등록, 재직 증빙을 투찰 전에 대조하는 편이 좋다.",
+      "## 출처 메모",
+      "- 나라장터 공고: https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01851043&bidPbancOrd=000 - 발주기관 입찰공고문 PDF: https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01851043&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03 - 발주기관 제안요청서: https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01851043&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+    ],
+    "category": "bids",
+    "author": {
+      "name": "서영호",
+      "role": "공공입찰 전담기자"
+    },
+    "publishedAt": "2026-11-29T06:29:00Z",
+    "reporting": "desk",
+    "verificationNote": "기관 공고 상세와 첨부 원문에서 마감·지원 대상·제출 순서를 대조했다.",
+    "addedValue": "입찰 참가 등록과 가격 제출 마감을 분리하고 발표자 불일치 시의 처리 기준을 확인했다.",
+    "sourceBasis": "primary",
+    "visualType": "ai-illustration",
+    "aiRole": [
+      "research-assist",
+      "draft-assist",
+      "image"
+    ],
+    "reviewedBy": "모두일보 독립 리뷰 담당",
+    "reviewedAt": "2026-11-29T06:13:00Z",
+    "reporterInsight": "서류심사를 통과해도 제안서의 책임자와 나라장터 발표자가 다르면 서면평가 대상이 되므로 업체는 두 곳의 이름과 재직 증빙을 투찰 전에 대조해야 한다.",
+    "readerChecklist": [
+      "단독 입찰 자격 확인",
+      "제안서 먼저 등록",
+      "PM 발표자와 재직 증빙 확인"
+    ],
+    "imageUrl": "/stock/2026-11-29-kotra-overseas-branch-evaluation-tender.jpg",
+    "imageCaption": "AI 생성 이미지. 실제 사진이 아닙니다.",
+    "tags": [
+      "\"코트라\"",
+      "\"해외지사화\"",
+      "\"나라장터\"",
+      "\"입찰\"",
+      "\"선정평가\"",
+      "\"용역책임자\"",
+      "\"제안서\"",
+      "\"제한경쟁\""
+    ],
+    "isBreaking": false,
+    "readCount": 0,
+    "type": "article"
+  },
+  {
+    "id": "2026-11-29-ulsan-green-energy-startup-support-email",
+    "slug": "2026-11-29-ulsan-green-energy-startup-support-email",
+    "title": "울산 에너지 창업 지원, 장비 이용·기술 상담 함께 신청",
+    "summary": "친환경·에너지 창업기업 약 10곳을 모집한다. 12월 31일 오후 6시까지이며 상세 공고는 이메일 접수로 안내한다.",
+    "body": [
+      "울산창조경제혁신센터가 한국에너지기술연구원과 함께 친환경·에너지 분야 신산업 기술을 바탕으로 창업한 기업을 지원한다. 모집 규모는 10곳 안팎이며 12월 31일 오후 6시까지 접수한다. 모집 규모가 차면 먼저 마감될 수 있다.",
+      "## 필요한 작업에 맞춰 세 가지 중 선택",
+      "기술지원은 개발 과정의 애로 진단이나 연구개발 상담에 해당한다. 장비지원에서는 분석장비와 이차전지 제조·평가장비를 이용할 수 있다. 열유동, 전기화학, 전과정평가 등의 시뮬레이션이나 해석은 소프트웨어 지원으로 신청한다. 공고는 복수 선택을 허용하며 기업 부담금은 없다고 안내한다.",
+      "선정 뒤 지원은 12월 31일까지다. 남은 기간이 기업마다 달라질 수 있으므로 신청서에 지금 막힌 개발 작업과 가능한 장비 사용 일정을 함께 적으면 요청 범위를 명확히 할 수 있다.",
+      "## 다른 지역 기업은 이전계획을 입증해야",
+      "울산 밖에 있는 기업은 울산 이전계획을 입증하는 서류를 내야 신청할 수 있다. 울산창업허브의 상단 요약에는 홈페이지 접수라고 표시되지만, 같은 페이지의 상세 안내와 첨부 포스터는 신청서와 증빙을 한국에너지기술연구원 담당자 이메일로 내라고 안내한다. 메일 제목에는 공고가 정한 ‘창업도시 기술지원 신청’과 기업명을 넣어야 한다.",
+      "## 출처 메모",
+      "- 기업마당 공식 공고 및 첨부: https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128137 - 사업기관 공고 및 접수 안내: https://ulsanstartuphub.kr/program?category=apply&mod=view&idx=141"
+    ],
+    "category": "startup",
+    "author": {
+      "name": "남동균",
+      "role": "문화·스포츠부 기자"
+    },
+    "publishedAt": "2026-11-29T06:29:00Z",
+    "reporting": "desk",
+    "verificationNote": "기관 공고 상세와 첨부 원문에서 마감·지원 대상·제출 순서를 대조했다.",
+    "addedValue": "지원 세 종류를 구분하고 기관 페이지의 요약과 실제 제출 지시 차이를 확인했다.",
+    "sourceBasis": "primary",
+    "visualType": "ai-illustration",
+    "aiRole": [
+      "research-assist",
+      "draft-assist",
+      "image"
+    ],
+    "reviewedBy": "모두일보 독립 리뷰 담당",
+    "reviewedAt": "2026-11-29T06:13:00Z",
+    "reporterInsight": "허브 상단에는 홈페이지 접수로 표시돼도 상세 공고는 이메일을 지정하므로 기업은 연구원 주소를 확인하고 공고가 정한 제목과 증빙을 넣어 보내야 한다.",
+    "readerChecklist": [
+      "창업·분야 요건 확인",
+      "신청 항목 선택",
+      "신청서와 입증자료 이메일 제출"
+    ],
+    "imageUrl": "/stock/2026-11-29-ulsan-green-energy-startup-support-email.jpg",
+    "imageCaption": "AI 생성 이미지. 실제 사진이 아닙니다.",
+    "tags": [
+      "\"울산창조경제혁신센터\"",
+      "\"창업기업\"",
+      "\"친환경\"",
+      "\"에너지\"",
+      "\"한국에너지기술연구원\"",
+      "\"장비\"",
+      "\"시뮬레이션\"",
+      "\"기술지원\""
+    ],
+    "isBreaking": false,
+    "readCount": 0,
+    "type": "article"
+  },
+  {
+    "id": "2026-11-29-vietnam-robot-center-first-round-brief",
+    "slug": "2026-11-29-vietnam-robot-center-first-round-brief",
+    "title": "베트남 로봇센터 구축 공모, 1차는 교육 공간과 장비 설치",
+    "summary": "한국로봇산업진흥원이 1차 구축 과제 1건을 모집한다. 12월 15일부터 24일 오후 4시까지 온라인 접수 예정이다.",
+    "body": [
+      "한국로봇산업진흥원이 베트남 글로벌 로봇센터의 1차 구축을 맡을 과제 1건을 모집한다. 공고상 접수는 12월 15일부터 24일 오후 4시까지다. 국내 영리기업 또는 비영리기관이 주관기관으로 신청할 수 있다. 현지 공간 조성, 로봇 조달·설치, 현지 협력과 해외사업·사업비 관리 역량이 필요하다. 로봇산업 국제협력이나 해외 공간 구축 등 관련 사업 경험도 갖춰야 한다.",
+      "## 1차는 공간 사용권과 교육 환경 조성",
+      "이번 공모의 예산은 국비 약 1억1000만원이며 별도 사업비 매칭은 없다. 선정 과제의 수행기간은 공고상 내년 1월 1일부터 3월 31일까지다. 과제 범위에는 현지 공간 사용권 확보, 사무공간과 교육공간 조성, 국산 교육용 로봇의 운송·현지 설치와 담당자 교육이 포함된다.",
+      "진흥원 공고의 단계표는 센터 개소와 추가 실증 환경 조성을 2차 사업의 예정 내용으로 구분한다. 기업은 전체 사업의 구상을 통째로 계획서에 넣기보다 이번 기간 안에 맡을 공간과 장비 업무를 먼저 구체화할 필요가 있다.",
+      "## 온라인 접수와 접수증 확인",
+      "주관기관 총괄책임자가 진흥원 사업관리시스템에서 사업계획서와 증빙을 제출한다. 공고는 오프라인 접수를 받지 않으며 과제신청 화면에서 접수증을 확인하도록 했다. 계획서는 한글 파일과 날인한 PDF를 각각 준비한다. 제안기관은 한국에서의 장비 조달과 베트남 현지 운송·설치 일정을 분리해 협약 기간 안에 준비 가능한지 검토하는 편이 좋다.",
+      "## 출처 메모",
+      "- 기업마당 공식 공고 및 첨부: https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128140 - 사업기관 공고 및 접수 안내: https://www.kiria.org/portal/info/portalInfoBusinessWrite.do?pageIndex=1&pageUnit=10&mode=update&ibusCode=IBUS_000000000001275&recordCountPerPage=10 - 로봇산업진흥원 사업관리시스템: https://www.kiria.org/pms"
+    ],
+    "category": "deals",
+    "author": {
+      "name": "서영호",
+      "role": "공공입찰 전담기자"
+    },
+    "publishedAt": "2026-11-29T06:29:00Z",
+    "reporting": "desk",
+    "verificationNote": "기관 공고 상세와 첨부 원문에서 마감·지원 대상·제출 순서를 대조했다.",
+    "addedValue": "첫 구축 단계와 후속 센터 계획을 나눠 제안기관이 맡을 범위를 구체화했다.",
+    "sourceBasis": "primary",
+    "visualType": "ai-illustration",
+    "aiRole": [
+      "research-assist",
+      "draft-assist",
+      "image"
+    ],
+    "reviewedBy": "모두일보 독립 리뷰 담당",
+    "reviewedAt": "2026-11-29T06:16:00Z",
+    "reporterInsight": "현지 수행 역량과 유사한 사업 경험을 모두 증명해야 하므로 주관기관은 관련 실적을 계획서에 붙이고 총괄책임자가 PMS에서 제출을 마친 뒤 접수증을 확인해야 한다.",
+    "readerChecklist": [
+      "1차 범위와 선정 요건 확인",
+      "공간·교육 장비 구축 계획 작성",
+      "PMS 접수증 확인"
+    ],
+    "imageUrl": "/stock/2026-11-29-vietnam-robot-center-first-round-brief.jpg",
+    "imageCaption": "AI 생성 이미지. 실제 사진이 아닙니다.",
+    "tags": [
+      "\"한국로봇산업진흥원\"",
+      "\"베트남\"",
+      "\"글로벌로봇센터\"",
+      "\"GRC\"",
+      "\"산업협력\"",
+      "\"교육용로봇\"",
+      "\"해외진출\"",
+      "\"공모\""
     ],
     "isBreaking": false,
     "readCount": 0,
