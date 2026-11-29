@@ -150506,6 +150506,115 @@ export const CONTENT_ARTICLES: Article[] = [
     "type": "article"
   },
   {
+    "id": "2026-11-30-hampyeong-fishery-gasoline-retroactive-support",
+    "slug": "2026-11-30-hampyeong-fishery-gasoline-retroactive-support",
+    "title": "\"함평 어업용 면세유 보조, 10~11월 면세휘발유 사용분 대상\"",
+    "summary": "\"함평군이 어업용 면세휘발유 인상분 정액 지원 신청을 12월 9일까지 받는다. 군에 등록한 동력 어선·관리선 요건과 면세유류카드 발급 여부를 함께 확인해야 한다.\"",
+    "body": [
+      "함평군은 어업용 면세휘발유 인상분에 대한 정액 보조금 지원 신청을 12월 9일까지 받는다. 공고에 적힌 사업 기간은 10~12월이지만 보조금 산정에 반영하는 사용분은 10월과 11월이다. 신청 전에 12월 급유분이나 다른 유종을 지원액에 넣어 계산하면 실제 대상과 차이가 날 수 있다.",
+      "## 카드와 선박 요건을 함께 확인",
+      "공고가 제시한 대상은 관내 어업용 면세유류카드를 발급받은 어선과 관리선이다. 세부 기준은 함평군에 등록하고 해당 어업 허가를 받은 동력어선, 또는 관련 규정에 따라 관리선으로 지정된 동력어선을 명시한다. 카드가 있어도 선박의 등록과 허가·지정 조건을 확인할 필요가 있다.",
+      "## 신청서는 주소지 읍·면에 방문 제출",
+      "어업허가증 또는 허가내역서, 해당하는 경우 양식어업 면허나 행사계약 증빙을 준비한다. 공고는 신청서와 함께 신분증, 통장 사본, 행정정보이용동의서도 요구한다. 기존 서식에 적어 둔 허가번호가 있더라도 현재 신청할 선박의 등록·허가 내역과 맞는지 대조하면 된다. 군은 12월 중 신청서 심사와 대상자 선정 통보를 진행할 예정이다.",
+      "## 출처 메모",
+      "- 함평군 고시공고: https://www.hampyeong.go.kr/pg/GosiDetail.do?SEQ=33055&pageId=www273&listGubun=&notAncmtSeCode=01,03,04&search_Type=&search_Text=&pageIndex=1 - 기업마당 원공고 안내: https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128165"
+    ],
+    "category": "grants",
+    "author": {
+      "name": "김영환",
+      "role": "경제부 기자"
+    },
+    "publishedAt": "2026-11-30T06:25:00Z",
+    "reporting": "desk",
+    "verificationNote": "기관 공고 상세와 첨부 원문을 대조해 접수 일정과 주요 요건을 확인했다.",
+    "addedValue": "공고의 전체 사업 기간과 소급 지원하는 실제 면세휘발유 사용 기간을 분리해 제시했다.",
+    "sourceBasis": "primary",
+    "visualType": "ai-illustration",
+    "aiRole": [
+      "research-assist",
+      "draft-assist",
+      "image"
+    ],
+    "reviewedBy": "모두일보 독립 리뷰 담당",
+    "reviewedAt": "2026-11-30T06:14:00Z",
+    "reporterInsight": "사업기간이 12월까지여도 지원 대상은 10~11월 구매분이므로 면세유류 구입카드의 이용 내역을 확인한 뒤 주소지 읍·면사무소를 방문해야 한다.",
+    "readerChecklist": [
+      "면세휘발유 사용월",
+      "어선 등록과 카드 요건",
+      "주소지 읍·면 방문 서류"
+    ],
+    "imageUrl": "/stock/2026-11-30-hampyeong-fishery-gasoline-retroactive-support.jpg",
+    "imageCaption": "AI 생성 이미지. 실제 사진이 아닙니다.",
+    "tags": [
+      "\"함평\"",
+      "\"어업인\"",
+      "\"면세휘발유\"",
+      "\"어업용 면세유\"",
+      "\"동력 어선\"",
+      "\"관리선\"",
+      "\"수산 지원\"",
+      "\"소급 지원\""
+    ],
+    "isBreaking": false,
+    "readCount": 0,
+    "type": "article"
+  },
+  {
+    "id": "2026-11-30-songpa-sme-loan-bank-assessment-first",
+    "slug": "2026-11-30-songpa-sme-loan-bank-assessment-first",
+    "title": "\"송파 중기 협력자금 12월 10일까지 예정, 은행 확인이 먼저\"",
+    "summary": "\"송파구 중소기업 협력자금은 12월 10일까지 신청을 받을 예정이다. 기업당 최대 2억 원의 융자 심사는 은행 사전상담과 확인 날인부터 시작한다.\"",
+    "body": [
+      "송파구의 2026년 중소기업 협력자금 융자지원 신청 기한은 공고상 12월 10일이다. 자금이 먼저 소진되면 조기 마감될 수 있다.",
+      "접수를 준비하는 기업이 먼저 연락할 곳은 구청 접수 창구가 아니라 우리은행 송파구청지점이다. 은행 사전상담 뒤 신청서에 은행 확인 날인을 받아야 한다.",
+      "## 이자 지원과 융자 한도",
+      "기업당 융자 한도는 2억 원이다. 공고가 안내한 최대 연 2%는 구가 지원하는 이자 수준으로, 실제 은행 대출금리는 사전상담에서 확인한다. 상환은 2년 거치 후 3년 균등분할 조건이다. 은행의 기준에 맞는 부동산 담보나 신용보증서 등 담보능력이 있어야 하므로, 지원 대상이라고 해서 대출 금액이 확정되는 것은 아니다.",
+      "## 사업자등록 뒤 6개월, 매출실적 필요",
+      "신청일 기준 송파구에서 사업자등록을 한 지 6개월 이상이고 매출실적이 있는 중소기업이 대상이다. 구 기금이나 협력자금을 상환 중인 기업과 국세·지방세 체납 기업 등은 제외한다. 은행 단계가 끝나면 융자신청서, 사업계획서와 중소기업확인서 등을 구청 경제진흥과에 방문 또는 우편으로 제출한다.",
+      "## 출처 메모",
+      "- 송파구 융자지원 공고: https://www.songpa.go.kr/www/selectGosiData.do?not_ancmt_mgt_no=33174&key=2776 - 기업마당 원공고 안내: https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128149"
+    ],
+    "category": "grants",
+    "author": {
+      "name": "김영환",
+      "role": "경제부 기자"
+    },
+    "publishedAt": "2026-11-30T06:26:00Z",
+    "reporting": "desk",
+    "verificationNote": "기관 공고 상세와 첨부 원문을 대조해 접수 일정과 주요 요건을 확인했다.",
+    "addedValue": "은행과 구청 역할을 나누고 2억 원 융자한도와 최대 연 2% 이자지원의 차이를 설명했다.",
+    "sourceBasis": "primary",
+    "visualType": "ai-illustration",
+    "aiRole": [
+      "research-assist",
+      "draft-assist",
+      "image"
+    ],
+    "reviewedBy": "모두일보 독립 리뷰 담당",
+    "reviewedAt": "2026-11-30T06:14:00Z",
+    "reporterInsight": "구청에 바로 서류를 보내면 은행 확인이 빠질 수 있으므로 거래 가능한 취급 은행에서 담보와 대출 가능 금액을 상담하고 확인을 받은 뒤 접수하는 순서다.",
+    "readerChecklist": [
+      "은행 사전상담과 날인",
+      "송파 사업자등록·매출",
+      "잔여 자금과 구청 서류"
+    ],
+    "imageUrl": "/stock/2026-11-30-songpa-sme-loan-bank-assessment-first.jpg",
+    "imageCaption": "AI 생성 이미지. 실제 사진이 아닙니다.",
+    "tags": [
+      "\"송파구\"",
+      "\"중소기업\"",
+      "\"협력자금\"",
+      "\"융자\"",
+      "\"이자 지원\"",
+      "\"우리은행\"",
+      "\"중소기업확인서\"",
+      "\"시설자금\""
+    ],
+    "isBreaking": false,
+    "readCount": 0,
+    "type": "article"
+  },
+  {
     "id": "keco-small-business-esg-support-2026",
     "slug": "keco-small-business-esg-support-2026",
     "title": "한국환경공단 ESG 지원 5개사 내외…400만원 이내 컨설팅·평가, 물기업 가점",
