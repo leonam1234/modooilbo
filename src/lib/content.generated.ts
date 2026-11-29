@@ -150506,6 +150506,171 @@ export const CONTENT_ARTICLES: Article[] = [
     "type": "article"
   },
   {
+    "id": "2026-11-30-daegu-gyodong-travel-tender-visit-after-price",
+    "slug": "2026-11-30-daegu-gyodong-travel-tender-visit-after-price",
+    "title": "\"대구 교동 관광상품 용역 전자투찰 8일 마감, 방문 제출일은 공고 안에서 달라\"",
+    "summary": "\"대구전통시장진흥재단 교동 관광용역의 가격입찰 마감은 12월 8일 오후 4시다. 방문 접수일은 공고에 8일과 18일로 다르게 표기됐다.\"",
+    "body": [
+      "대구전통시장진흥재단이 교동 글로컬상권 관광 프로그램 개발·상품화 용역을 발주했다. 과업금액은 부가가치세를 포함해 2억 원이다.",
+      "참여 업체는 나라장터 가격입찰을 먼저 마쳐야 한다. 방문 접수일은 입찰공고문 안에서 12월 8일과 18일로 다르게 표기돼 발주처 확인이 필요하다.",
+      "## 전자 가격입찰 마감과 방문 일정을 분리",
+      "나라장터 입찰 참가자격 등록 마감은 12월 7일 오후 6시다. 가격입찰은 8일 오후 4시까지 받는다. 추진일정 표에는 방문 접수가 8일 오후 1~4시로, 접수 세부 항목에는 18일 오후 1~4시로 적혀 있다. 제안요청서도 같은 날짜 차이를 보인다. 공고는 제안서를 전자조달시스템에 온라인으로 제출한 뒤 대구 남구 대명로 215의 재단에 정량·정성 제안서 인쇄본, USB, 밀봉 날인한 가격제안서를 직접 내도록 안내했다. 우편·택배·이메일 제출은 받지 않는다.",
+      "## 여행업 등록과 중소기업 확인서",
+      "공고는 종합여행업이나 국내외여행업으로 등록한 중소기업 또는 소상공인을 대상으로 한다. 유효한 중소기업·소상공인 확인서가 필요하고 공동수급은 불허한다. 과업에는 방문객의 체류 시간별 코스 개발, 교동 웰컴키트 기획과 온라인 여행 플랫폼 상품화가 포함된다. 계약 방식은 제안서를 심사한 뒤 협상을 거치는 방식이다.",
+      "## 출처 메모",
+      "- 나라장터 공고 R26BK01860802: https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860802&bidPbancOrd=000 - 발주기관 입찰공고문 PDF: https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01860802&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03 - 발주기관 제안요청서: https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01860802&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+    ],
+    "category": "bids",
+    "author": {
+      "name": "서영호",
+      "role": "공공입찰 전담기자"
+    },
+    "publishedAt": "2026-11-30T06:32:00Z",
+    "reporting": "desk",
+    "verificationNote": "기관 공고 상세와 첨부 원문을 대조해 접수 일정과 주요 요건을 확인했다.",
+    "addedValue": "전자 가격입찰 마감과 방문 접수일의 서로 다른 원문 표기를 대조했다.",
+    "sourceBasis": "primary",
+    "visualType": "ai-illustration",
+    "aiRole": [
+      "research-assist",
+      "draft-assist",
+      "image"
+    ],
+    "reviewedBy": "모두일보 독립 리뷰 담당",
+    "reviewedAt": "2026-11-30T06:21:00Z",
+    "reporterInsight": "방문일은 발주처 확인을 받고 확정해야 하며, 그 확인을 기다리는 동안에도 12월 8일 오후 4시 전자 가격입찰 마감과 온라인 제안서 제출은 별도로 관리해야 한다.",
+    "readerChecklist": [
+      "여행업 업종 등록",
+      "전자 가격입찰과 제안서 제출",
+      "방문일 발주처 확인"
+    ],
+    "imageUrl": "/stock/2026-11-30-daegu-gyodong-travel-tender-visit-after-price.jpg",
+    "imageCaption": "AI 생성 이미지. 실제 사진이 아닙니다.",
+    "tags": [
+      "\"대구\"",
+      "\"교동\"",
+      "\"관광\"",
+      "\"용역 입찰\"",
+      "\"나라장터\"",
+      "\"여행업\"",
+      "\"제안서\"",
+      "\"대구전통시장진흥재단\""
+    ],
+    "isBreaking": false,
+    "readCount": 0,
+    "type": "article"
+  },
+  {
+    "id": "2026-11-30-goheung-horticulture-25-projects-eligibility",
+    "slug": "2026-11-30-goheung-horticulture-25-projects-eligibility",
+    "title": "\"고흥 원예특작 25개 사업, 12월 1일부터 사업지 읍·면 신청 예정\"",
+    "summary": "\"고흥군이 2027년 원예특작 분야 25개 사업 신청을 12월 1일 오전 9시부터 받을 예정이다. 신청 창구는 사업대상지 읍·면사무소다.\"",
+    "body": [
+      "고흥군은 2027년 원예특작 지원사업 신청을 12월 1일 오전 9시부터 18일 오후 6시까지 받을 예정이다.",
+      "접수 장소는 사업대상지 읍·면사무소 산업팀이다. 공고에는 과수 7개, 시설원예 9개, 노지채소 9개 등 25개 사업이 올라왔다.",
+      "## 시설·노지에 따라 신청 사업이 다르다",
+      "과수 분야에는 조생복숭아 생산기반 구축과 고흥키위 브랜드 육성이 포함됐다. 시설원예에는 딸기 생산시설 현대화와 중소농 스마트팜 기반 조성, 노지채소에는 양파 흑색썩음균핵병 예방과 생분해성 멀칭 농자재 지원 등이 들어 있다. 같은 농가라도 무엇을 재배하는지, 보조금을 어떤 시설이나 자재에 쓰려는지에 따라 확인할 지침이 달라진다.",
+      "## 농업경영체 등록과 제외 조건",
+      "신청 대상은 고흥군에 농업경영체를 등록한 농업인과 농업법인이다. 공고는 재배면적 1000㎡ 미만, 농업 외 본인 종합소득 4700만 원 이상 등을 제외 조건으로 제시했다. 의무자조금 적용 품목의 미납분은 신청 전에 해소해야 한다. 품목별 조건은 개별 사업 지침에 나뉘어 있고, 2027년 예산 확정 결과에 따라 일부 사업이 조정될 수 있다.",
+      "## 출처 메모",
+      "- 고흥군 사업 공고: https://www.goheung.go.kr/contentsView.do?pageId=www99&action=V&seq=41661 - 기업마당 원공고 안내: https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128161"
+    ],
+    "category": "industry",
+    "author": {
+      "name": "최은영",
+      "role": "국제부 기자"
+    },
+    "publishedAt": "2026-11-30T06:32:00Z",
+    "reporting": "desk",
+    "verificationNote": "기관 공고 상세와 첨부 원문을 대조해 접수 일정과 주요 요건을 확인했다.",
+    "addedValue": "과수·시설·노지 사업을 나누고 경영체와 재배 규모 등 탈락 가능 요건을 대조했다.",
+    "sourceBasis": "primary",
+    "visualType": "ai-illustration",
+    "aiRole": [
+      "research-assist",
+      "draft-assist",
+      "image"
+    ],
+    "reviewedBy": "모두일보 독립 리뷰 담당",
+    "reviewedAt": "2026-11-30T06:18:00Z",
+    "reporterInsight": "농가 전체 면적을 기준으로 삼으면 신청 가능 여부를 잘못 판단할 수 있으므로 해당 재배품목의 면적과 개별 사업 지침을 먼저 대조하고 사업장 읍·면을 확인해야 한다.",
+    "readerChecklist": [
+      "품목·사업 지침",
+      "경영체와 재배면적",
+      "사업대상지 읍·면 창구"
+    ],
+    "imageUrl": "/stock/2026-11-30-goheung-horticulture-25-projects-eligibility.jpg",
+    "imageCaption": "AI 생성 이미지. 실제 사진이 아닙니다.",
+    "tags": [
+      "\"고흥\"",
+      "\"농업인\"",
+      "\"과수\"",
+      "\"시설원예\"",
+      "\"노지채소\"",
+      "\"농업경영체\"",
+      "\"스마트팜\"",
+      "\"보조사업\""
+    ],
+    "isBreaking": false,
+    "readCount": 0,
+    "type": "article"
+  },
+  {
+    "id": "2026-11-30-gwanak-startup-center-four-person-offices",
+    "slug": "2026-11-30-gwanak-startup-center-four-person-offices",
+    "title": "\"서울창업센터 관악 4인실 두 곳, 입주 시점과 연간 사용료 달라\"",
+    "summary": "\"서울창업센터 관악이 12월 11일 오후 6시까지 입주기업을 모집한다. 4인실 두 곳은 2027년 1월과 3월에 나눠 입주하며 첫해 사용료가 다르다.\"",
+    "body": [
+      "서울창업센터 관악이 4인용 사무실 두 곳에 들어올 창업기업을 12월 11일 오후 6시까지 모집한다.",
+      "두 공간의 정원은 같지만 입주 기준일은 두 달 차이가 난다. 첫해 공고 기준 연간 사용료 차이는 3만2500원이다.",
+      "## 1월 3층, 3월 5층",
+      "2027년 1월 입주 기준인 3층 4인실은 11.74㎡에 연 34만3748원이다. 3월 기준인 5층 4인실은 12.85㎡에 연 37만6248원이다. 두 금액에 부가세는 별도다. 기존 기업의 계약이 끝난 뒤 실제 계약일을 협의하며, 시가표준액과 개별공시지가 등에 따라 사용료가 달라질 수 있다. 최초 입주 기간은 2년이고, 연장평가를 통과하면 1년씩 두 차례 연장할 수 있다.",
+      "## 업력과 본점 주소 이전 조건",
+      "공고일 기준 사업을 개시한 지 7년 미만인 신기술 창업기업이나, 업력 10년 이내의 신산업 창업기업이 지원 대상이다. 최종 선정 뒤 1개월 안에 입주 시설로 본점 주소를 이전할 수 있어야 한다. 포털에 회원가입하는 것과 온라인 신청을 마치는 것은 별도 단계이므로, 기업은 서울창업센터 관악 접수 페이지에서 신청서 제출 상태까지 확인하는 편이 좋다.",
+      "## 출처 메모",
+      "- 서울창업센터 관악 공고·첨부: https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?pbancSn=179878&schM=view - 서울창업센터 관악 온라인 접수: https://sscgwanak.startup-plus.kr/project?support=MOV"
+    ],
+    "category": "startup",
+    "author": {
+      "name": "남동균",
+      "role": "문화·스포츠부 기자"
+    },
+    "publishedAt": "2026-11-30T06:32:00Z",
+    "reporting": "desk",
+    "verificationNote": "기관 공고 상세와 첨부 원문을 대조해 접수 일정과 주요 요건을 확인했다.",
+    "addedValue": "두 사무실의 입주 월·면적·비용을 맞대고 최초 계약과 연장 조건을 구분했다.",
+    "sourceBasis": "primary",
+    "visualType": "ai-illustration",
+    "aiRole": [
+      "research-assist",
+      "draft-assist",
+      "image"
+    ],
+    "reviewedBy": "모두일보 독립 리뷰 담당",
+    "reviewedAt": "2026-11-30T06:18:00Z",
+    "reporterInsight": "같은 4인실이어도 입주가 두 달 차이 나므로 신청할 때 필요한 이전 시점과 첫해 면적별 사용료를 함께 비교하고 기존 기업 퇴거 뒤 확정할 계약일을 확인해야 한다.",
+    "readerChecklist": [
+      "창업 업력과 분야",
+      "희망 입주월 및 면적",
+      "본점 이전 가능일"
+    ],
+    "imageUrl": "/stock/2026-11-30-gwanak-startup-center-four-person-offices.jpg",
+    "imageCaption": "AI 생성 이미지. 실제 사진이 아닙니다.",
+    "tags": [
+      "\"서울\"",
+      "\"관악\"",
+      "\"스타트업\"",
+      "\"입주기업\"",
+      "\"창업공간\"",
+      "\"본점 이전\"",
+      "\"사무실\"",
+      "\"K-Startup\""
+    ],
+    "isBreaking": false,
+    "readCount": 0,
+    "type": "article"
+  },
+  {
     "id": "2026-11-30-hampyeong-fishery-gasoline-retroactive-support",
     "slug": "2026-11-30-hampyeong-fishery-gasoline-retroactive-support",
     "title": "\"함평 어업용 면세유 보조, 10~11월 면세휘발유 사용분 대상\"",
@@ -150554,6 +150719,281 @@ export const CONTENT_ARTICLES: Article[] = [
       "\"관리선\"",
       "\"수산 지원\"",
       "\"소급 지원\""
+    ],
+    "isBreaking": false,
+    "readCount": 0,
+    "type": "article"
+  },
+  {
+    "id": "2026-11-30-jeju-location-production-spending-evidence",
+    "slug": "2026-11-30-jeju-location-production-spending-evidence",
+    "title": "\"제주 촬영 제작비 3차 지원, 촬영 회차와 도내 지출 함께 본다\"",
+    "summary": "\"제주콘텐츠진흥원 3차 제작비 공고의 접수 일정은 11월 30일부터 12월 9일 오후 2시까지다. 제주 촬영 회차와 도내 지출액이 주요 자격 기준이다.\"",
+    "body": [
+      "제주콘텐츠진흥원의 3차 로케이션 영상물 제작비 지원 공고는 11월 30일부터 12월 9일 오후 2시까지를 신청 기간으로 제시했다.",
+      "제주에서 촬영한 제작사는 촬영 회차와 도내 지출을 각각 입증해야 한다. 일반 기준은 제주 촬영 5회차 이상에 도내 소비액 1000만 원 이상이다.",
+      "## 작품 유형에 따라 달라지는 최소 회차",
+      "예능과 웹드라마, 해외 방영·개봉 다큐멘터리는 도내 촬영 3회차 이상으로 기준이 낮아진다. 도내 소비액 기준 1000만 원은 동일하다. 촬영과 지출의 인정 범위는 2026년 1월 1일부터 12월 7일까지다. 다만 그 기간 안이라도 신청을 먼저 접수한 뒤 촬영한 회차와 그에 따른 도내 지출은 인정하지 않는다. 무료 OTT에만 공개하는 웹드라마도 대상에서 제외한다. 대상은 극장 개봉이 확정된 장편극영화, 편성이 확정된 드라마·예능, 해외 다큐멘터리 등이다.",
+      "## 도내 소비액 30%는 지원 가능액을 잡는 기준",
+      "공고의 산정 기준은 부가세를 뺀 도내 인정 소비액의 30%로, 상한은 일반 대상 1억 원, 예능 2000만 원이다. 최종 지급액은 심사 점수와 예산에 따라 낮아질 수 있다. 사업자등록증과 공인회계정산서 또는 공인 회계감사보고서, 거래 내역 증빙 등을 공식 이메일로 낸 뒤 접수 확인 전화를 해야 한다.",
+      "## 출처 메모",
+      "- 제주콘텐츠진흥원 공고·서식: https://www.ofjeju.kr/communication/notifications/notice.htm?act=view&seq=2073909 - 제주콘텐츠진흥원 공고문 원본: https://www.ofjeju.kr/communication/notifications/notice.htm?act=download&no=1&seq=2073909"
+    ],
+    "category": "deals",
+    "author": {
+      "name": "남동균",
+      "role": "문화·스포츠부 기자"
+    },
+    "publishedAt": "2026-11-30T06:32:00Z",
+    "reporting": "desk",
+    "verificationNote": "기관 공고 상세와 첨부 원문을 대조해 접수 일정과 주요 요건을 확인했다.",
+    "addedValue": "작품 유형별 최소 회차와 공통 지출 기준, 지급 상한과 평가 감액 가능성을 나눴다.",
+    "sourceBasis": "primary",
+    "visualType": "ai-illustration",
+    "aiRole": [
+      "research-assist",
+      "draft-assist",
+      "image"
+    ],
+    "reviewedBy": "모두일보 독립 리뷰 담당",
+    "reviewedAt": "2026-11-30T06:21:00Z",
+    "reporterInsight": "제작사는 제출 시점이 촬영 회차와 인정 소비액을 가르는 기준이므로 필요한 제주 촬영과 관련 거래 증빙을 확보하고 외부 회계 검토를 마친 뒤 접수해야 한다.",
+    "readerChecklist": [
+      "촬영 회차·날짜",
+      "도내 지출 증빙",
+      "이메일 제출 후 접수확인 전화"
+    ],
+    "imageUrl": "/stock/2026-11-30-jeju-location-production-spending-evidence.jpg",
+    "imageCaption": "AI 생성 이미지. 실제 사진이 아닙니다.",
+    "tags": [
+      "\"제주\"",
+      "\"로케이션\"",
+      "\"영상 제작비\"",
+      "\"영화\"",
+      "\"드라마\"",
+      "\"예능\"",
+      "\"제주콘텐츠진흥원\"",
+      "\"지역 지출\""
+    ],
+    "isBreaking": false,
+    "readCount": 0,
+    "type": "article"
+  },
+  {
+    "id": "2026-11-30-kau-incubator-six-rooms-registration-deadlines",
+    "slug": "2026-11-30-kau-incubator-six-rooms-registration-deadlines",
+    "title": "\"한국항공대 창업보육실 6곳 모집, 사업자 주소 등록기한 두 갈래\"",
+    "summary": "\"한국항공대가 창업보육실 신규 입주 신청을 12월 3일 밤 11시 59분까지 받는다. 예비창업자와 초기 기업은 선정 뒤 등록 절차와 기한이 다르다.\"",
+    "body": [
+      "한국항공대학교 창업보육센터가 고양 교내 보육실 여섯 곳의 입주 신청을 12월 3일 밤 11시 59분까지 이메일로 받는다. 대학이 첨부한 공고문에는 예비창업자와 공고일 기준 창업 5년 이내 기업이 대상으로 적혀 있다. K-Startup 소개문에는 7년과 5년이 함께 적혀 있어, 5년을 넘겼다면 제출 전 센터에 자격을 확인할 필요가 있다.",
+      "## 예비창업자 3개월, 초기기업 1개월",
+      "예비창업자는 입주 후 3개월 이내에 항공대 창업보육센터 주소로 사업자등록을 해야 한다. 초기창업기업은 입주 후 1개월 내 주소 이전 등록 조건이 있다. 본점 입주가 원칙이며 기업부설연구소 입주 예외에는 본점 소재에 관한 별도 조건이 붙는다. 법인은 등기부상 회사성립연월일, 개인사업자는 사업자등록증상 개업연월일을 기준으로 업력을 확인한다.",
+      "## 공고일 이후 발급분과 입주 일정",
+      "대학은 주민등록등본과 사업자등록증, 법인등기부등본을 제출할 때 공고일 이후 발급분을 요구한다. 신청서와 사업계획서에는 지정 양식을 사용한다. 선정 예정일은 12월 8일이며 승인받은 기업은 12월 23일까지 입주계약을 체결하는 일정이다.",
+      "## 월 비용과 초기 납부 항목",
+      "호실에 따라 월 보육부담금은 부가세 포함 39만6000원에서 88만 원이다. 별도 관리비는 없고, 공간별 예치금은 100만~150만 원이다. 입주보증금은 이행지급보증보험증권으로 대체한다. 공고는 예치금을 계약 체결 뒤 입주 전에 납부하도록 하고 있어 월 부담금과 초기 비용을 따로 확인해야 한다.",
+      "## 출처 메모",
+      "- 한국항공대학교 창업보육센터 공고·첨부: https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?pbancSn=179879&schM=view - 한국항공대학교 창업보육센터 모집 공고문 PDF: https://www.k-startup.go.kr/afile/fileDownload/v1QDkYrrNQofiwhFMIpEzF-7ChM-A6PiwZsChjGqhDanjAkw"
+    ],
+    "category": "startup",
+    "author": {
+      "name": "남동균",
+      "role": "문화·스포츠부 기자"
+    },
+    "publishedAt": "2026-11-30T06:33:00Z",
+    "reporting": "desk",
+    "verificationNote": "기관 공고 상세와 첨부 원문을 대조해 접수 일정과 주요 요건을 확인했다.",
+    "addedValue": "포털 요약과 대학 첨부의 업력 표기를 대조하고 예비·기창업 등록 기한을 분리했다.",
+    "sourceBasis": "primary",
+    "visualType": "ai-illustration",
+    "aiRole": [
+      "research-assist",
+      "draft-assist",
+      "image"
+    ],
+    "reviewedBy": "모두일보 독립 리뷰 담당",
+    "reviewedAt": "2026-11-30T06:21:00Z",
+    "reporterInsight": "희망 호실을 정할 때 부가세 포함 월 부담금과 입주 전 낼 예치금을 따로 계산하고, 입주보증금에 해당하는 보증보험증권을 계약 전에 준비할 수 있는지 확인해야 한다.",
+    "readerChecklist": [
+      "대학 본문 기준 업력",
+      "이메일 접수기한",
+      "입주 뒤 사업자 등록 기한"
+    ],
+    "imageUrl": "/stock/2026-11-30-kau-incubator-six-rooms-registration-deadlines.jpg",
+    "imageCaption": "AI 생성 이미지. 실제 사진이 아닙니다.",
+    "tags": [
+      "\"한국항공대학교\"",
+      "\"고양\"",
+      "\"창업보육센터\"",
+      "\"입주기업\"",
+      "\"예비창업자\"",
+      "\"초기창업기업\"",
+      "\"이메일 접수\"",
+      "\"K-Startup\""
+    ],
+    "isBreaking": false,
+    "readCount": 0,
+    "type": "article"
+  },
+  {
+    "id": "2026-11-30-keco-environment-pilot-supplier-buyer-prematching",
+    "slug": "2026-11-30-keco-environment-pilot-supplier-buyer-prematching",
+    "title": "\"환경 실증 공급사·수요기관 사전 모집, 이미 팀 꾸렸다면 본사업 직행 가능\"",
+    "summary": "\"한국환경공단이 12월 10일 오후 6시까지 환경 실증 프로그램 사전 신청을 받는다. 사전 단계에서는 공급기업과 설치 장소를 제공할 기관이 각각 신청한다.\"",
+    "body": [
+      "한국환경공단이 2027년도 상생협력 실증 프로그램의 사전 신청을 12월 10일 오후 6시까지 이메일로 받는다. 환경기술 보유 기업과 설비를 설치할 수요기관을 연결하기 위한 절차다. 이미 자체적으로 협력팀을 꾸렸다면 사전 신청 없이 본사업에 지원할 수 있다.",
+      "## 공급과 설치 역할부터 나눠 확인",
+      "공급기업은 업력 2년 이상인 중소·중견기업으로, 신청 기술에 대한 특허권이나 녹색인증기술, 환경신기술 중 하나 이상을 보유해야 한다. 법인사업자는 개인 명의 특허로 신청할 수 없다. 수요기관은 실증할 장소를 제공하는 기업이나 지자체·공공기관 등이다. 사전 단계에서는 공급기업과 수요기관이 지정 양식을 바꾸지 않고 서류별 한 쪽 이내로 작성해 각각 직접 제출한다. 대리 제출이거나 직인이 누락되면 접수가 무효다. 본사업 컨소시엄은 수요기관 한 곳에 공급기업 한 곳 또는 여러 곳을 묶을 수 있다.",
+      "## 최대 15억 원은 본사업 공고안의 한도",
+      "공고가 안내한 컨소시엄당 최대 15억 원은 본사업의 지원 규모다. 공급기업 유형별 국고보조금 비율도 중소기업 70% 이하, 중견기업 50% 이하로 상이하다. 사전 신청을 한 회사나 기관은 기술 공유 절차와 별도로 추후 본사업 공고를 확인해 신청해야 한다.",
+      "## 출처 메모",
+      "- 한국환경공단 사전공고·첨부: https://www.keco.or.kr/web/lay1/bbs/S1T17C108/A/18/view.do?article_seq=100962 - 기업마당 원공고 안내: https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128157"
+    ],
+    "category": "deals",
+    "author": {
+      "name": "최은영",
+      "role": "국제부 기자"
+    },
+    "publishedAt": "2026-11-30T06:33:00Z",
+    "reporting": "desk",
+    "verificationNote": "기관 공고 상세와 첨부 원문을 대조해 접수 일정과 주요 요건을 확인했다.",
+    "addedValue": "사전 기술 공유와 본사업 선정을 구분하고 자체 팀에는 사전 신청이 필수가 아님을 확인했다.",
+    "sourceBasis": "primary",
+    "visualType": "ai-illustration",
+    "aiRole": [
+      "research-assist",
+      "draft-assist",
+      "image"
+    ],
+    "reviewedBy": "모두일보 독립 리뷰 담당",
+    "reviewedAt": "2026-11-30T06:21:00Z",
+    "reporterInsight": "사전 모집으로 협력 상대를 찾으려는 기관은 상대 기관에 제출을 맡기지 말고 각자 지정 서식과 직인을 확인해 공단의 접수 이메일로 직접 보내야 한다.",
+    "readerChecklist": [
+      "공급기업의 기술 권리",
+      "수요기관의 설치 장소",
+      "사전 신청과 본신청 구분"
+    ],
+    "imageUrl": "/stock/2026-11-30-keco-environment-pilot-supplier-buyer-prematching.jpg",
+    "imageCaption": "AI 생성 이미지. 실제 사진이 아닙니다.",
+    "tags": [
+      "\"한국환경공단\"",
+      "\"실증\"",
+      "\"공급기업\"",
+      "\"수요기관\"",
+      "\"컨소시엄\"",
+      "\"환경설비\"",
+      "\"사전 모집\"",
+      "\"기술사업화\""
+    ],
+    "isBreaking": false,
+    "readCount": 0,
+    "type": "article"
+  },
+  {
+    "id": "2026-11-30-korea-spain-energy-research-dual-submission",
+    "slug": "2026-11-30-korea-spain-energy-research-dual-submission",
+    "title": "\"한·스페인 에너지 공동연구 1개 과제 공모, 양국 모두 제출해야\"",
+    "summary": "\"한·스페인 에너지 공동연구 국내 전산 접수가 12월 3일 시작될 예정이다. 컨소시엄은 각국 기관에 같은 과제를 각각 신청해야 한다.\"",
+    "body": [
+      "한·스페인 에너지 국제공동연구 공모의 국내 전산 신청이 12월 3일부터 시작될 예정이다.",
+      "이번 공모의 핵심은 두 나라에 같은 과제를 별도로 접수하는 데 있다. 국내 접수만 끝냈거나 스페인 측만 신청한 경우 공고 기준 사전 제외 대상이다.",
+      "## 양국에 계획서, 국내 증빙은 별도 제출",
+      "한국 측은 연구개발계획서 등을 범부처통합연구지원시스템(IRIS)을 통해 한국에너지기술평가원에 제출한다. 재무제표와 사업자등록증은 IRIS에서 신청한 것과 같은 사업자등록번호로 평가원의 원클릭서비스에 별도 제출한다. 스페인 측 기관은 산업기술개발센터(CDTI)가 안내하는 접수처를 사용한다. 한국 마감은 2027년 2월 2일 오후 6시다. 공동 팀은 국내 제출 시각을 상대국 마감에도 그대로 적용하지 말고 스페인 측 안내를 따로 확인해야 한다.",
+      "## 총 15억 원 내외, 36개월 이내",
+      "공고는 태양광·풍력 등 재생에너지, 수소, 전력계통 분야에서 한 과제를 지원하는 계획을 제시했다. 한국 측 정부지원 연구개발비는 전체 기간 약 15억 원, 1차 연도 약 2억5000만 원이며 수행 기간은 36개월 이내다. 기업과 스페인 기관이 각각 참여해야 한다. 주관기관이 기업이라면 접수 마감일 현재 법인사업자여야 한다. 예산과 평가 결과 등에 따라 금액과 기간은 달라질 수 있다.",
+      "## 출처 메모",
+      "- 기후에너지환경부 공고: https://mcee.go.kr/home/web/board/read.do?menuId=10524&boardId=1910320&boardMasterId=39 - 범부처통합연구지원시스템: https://www.iris.go.kr - 기업마당 원공고 안내: https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128143 - 한국에너지기술평가원 재무·사업자 서류 제출: https://m.one-click.co.kr/#/ketep"
+    ],
+    "category": "industry",
+    "author": {
+      "name": "최은영",
+      "role": "국제부 기자"
+    },
+    "publishedAt": "2026-11-30T06:33:00Z",
+    "reporting": "desk",
+    "verificationNote": "기관 공고 상세와 첨부 원문을 대조해 접수 일정과 주요 요건을 확인했다.",
+    "addedValue": "공고 기간과 국내 전산 접수를 구분하고 양쪽 미접수 시 사전 제외 요건을 짚었다.",
+    "sourceBasis": "primary",
+    "visualType": "ai-illustration",
+    "aiRole": [
+      "research-assist",
+      "draft-assist",
+      "image"
+    ],
+    "reviewedBy": "모두일보 독립 리뷰 담당",
+    "reviewedAt": "2026-11-30T06:21:00Z",
+    "reporterInsight": "한국 측은 IRIS 접수에 쓴 사업자번호로 원클릭서비스 증빙까지 제출하고, 스페인 측 기관이 CDTI 안내에 맞춰 같은 과제를 별도로 접수했는지도 확인해야 한다.",
+    "readerChecklist": [
+      "한·스페인 컨소시엄",
+      "양측 접수 일정",
+      "동일 과제 제출"
+    ],
+    "imageUrl": "/stock/2026-11-30-korea-spain-energy-research-dual-submission.jpg",
+    "imageCaption": "AI 생성 이미지. 실제 사진이 아닙니다.",
+    "tags": [
+      "\"에너지\"",
+      "\"스페인\"",
+      "\"공동연구\"",
+      "\"정부 연구개발\"",
+      "\"한국에너지기술평가원\"",
+      "\"CDTI\"",
+      "\"IRIS\"",
+      "\"재생에너지\""
+    ],
+    "isBreaking": false,
+    "readCount": 0,
+    "type": "article"
+  },
+  {
+    "id": "2026-11-30-namincheon-polytechnic-electrician-designated-application",
+    "slug": "2026-11-30-namincheon-polytechnic-electrician-designated-application",
+    "title": "\"한국폴리텍대 남인천 전기원 1명 모집, 지정 서식으로 이메일 제출\"",
+    "summary": "\"한국폴리텍대 남인천캠퍼스가 12월 10일 밤 11시 59분까지 전기원 원서를 받을 일정이다. 전기 분야 기능사 이상 자격과 지정 서식이 필요하다.\"",
+    "body": [
+      "한국폴리텍대학 남인천캠퍼스가 전기원 업무직 한 명을 모집한다. 공고상 원서는 11월 30일부터 12월 10일 밤 11시 59분까지 이메일로 받는다. 대학 지정 양식을 사용해야 하며 방문과 우편 접수는 받지 않는다.",
+      "## 전기 분야 기능사 이상 필수",
+      "전기 분야 국가기술자격 기능사 이상을 가진 만 60세 미만이 지원할 수 있다. 학력과 성별 제한은 없다. 근무지는 인천 미추홀구 남인천캠퍼스로, 변전실·수변전설비 운영과 전기시설 유지보수 외에 조경 등 기타 시설관리도 맡는다. 주간 근무시간은 오전 9시부터 오후 6시까지이고, 정오부터 오후 1시까지가 휴게시간이다.",
+      "## 지정 서식과 공고 제목 형식부터 확인",
+      "제출 메일 제목은 공고에 적힌 업무직·지원직종·성명 형식에 맞춘다. 서류 절차에서는 자격과 지정 서식 준수를 확인하며 작성 오류자나 지원자격 미달자는 면접 대상에서 제외된다. 서류 통과자는 면접 일정을 개별 안내받는다. 공고상 면접은 12월 16일, 임용은 2027년 1월 1일 예정이다.",
+      "공고는 수습기간에 건강보험·고용보험·산재보험·국민연금에 가입하고, 수습을 마쳐 정규 임용되면 사학연금과 건강보험 체계로 전환한다고 설명한다. 최종합격자 발표는 12월 21일 예정으로 합격자에게 개별 통보한다.",
+      "## 출처 메모",
+      "- 알리오 기관 공고·서식: https://job.alio.go.kr/recruitview.do?idx=307532 - 알리오 첨부 채용공고문 원본: https://www.alio.go.kr/download/download.json?fileNo=3090751"
+    ],
+    "category": "labor",
+    "author": {
+      "name": "유승현",
+      "role": "사회부 기자"
+    },
+    "publishedAt": "2026-11-30T06:33:00Z",
+    "reporting": "desk",
+    "verificationNote": "기관 공고 상세와 첨부 원문을 대조해 접수 일정과 주요 요건을 확인했다.",
+    "addedValue": "지원 자격과 서류 적격 확인을 구분해 이메일 단독 접수에서 빠지기 쉬운 절차를 정리했다.",
+    "sourceBasis": "primary",
+    "visualType": "ai-illustration",
+    "aiRole": [
+      "research-assist",
+      "draft-assist",
+      "image"
+    ],
+    "reviewedBy": "모두일보 독립 리뷰 담당",
+    "reviewedAt": "2026-11-30T06:21:00Z",
+    "reporterInsight": "근무 조건을 볼 때 수습 중 적용되는 사회보험과 정규 임용 뒤의 연금·보험 체계를 구별하고, 12월 21일 개별 통보를 받을 연락처를 지정 서식에 정확히 써야 한다.",
+    "readerChecklist": [
+      "전기 분야 기능사 이상",
+      "지정 서식과 제목",
+      "이메일 제출과 마감 시각"
+    ],
+    "imageUrl": "/stock/2026-11-30-namincheon-polytechnic-electrician-designated-application.jpg",
+    "imageCaption": "AI 생성 이미지. 실제 사진이 아닙니다.",
+    "tags": [
+      "\"한국폴리텍대학\"",
+      "\"남인천캠퍼스\"",
+      "\"전기원\"",
+      "\"공공기관 채용\"",
+      "\"미추홀구\"",
+      "\"전기 기능사\"",
+      "\"이메일 접수\"",
+      "\"알리오\""
     ],
     "isBreaking": false,
     "readCount": 0,
@@ -150609,6 +151049,115 @@ export const CONTENT_ARTICLES: Article[] = [
       "\"우리은행\"",
       "\"중소기업확인서\"",
       "\"시설자금\""
+    ],
+    "isBreaking": false,
+    "readCount": 0,
+    "type": "article"
+  },
+  {
+    "id": "2026-11-30-yangyang-ex-snowplow-license-and-experience",
+    "slug": "2026-11-30-yangyang-ex-snowplow-license-and-experience",
+    "title": "\"도로공사 양양 제설 운전원 2명 모집, 대형면허 취득 뒤 경력 1년 필요\"",
+    "summary": "\"한국도로공사 양양지사가 기간제 제설 운전원 2명을 뽑는다. 1종 대형면허 취득 시점 이후 경력을 확인하고 우편 응시자는 도착 마감을 맞춰야 한다.\"",
+    "body": [
+      "한국도로공사 양양지사가 동절기 제설 운전원 두 명을 추가로 뽑는다. 공고에 명시된 원서 접수 일정은 11월 30일부터 12월 7일 오후 6시까지다. 1종 대형면허를 갖추고 그 면허를 취득한 뒤 1년 이상 운전한 경력이 필요하다.",
+      "## 운전경력증명서에는 대형면허 발급일 표시",
+      "공고는 서류전형에서 역량기술서와 자격증을 심사하고 이후 실기·면접을 거치는 절차를 제시했다. 면접에 가져갈 운전경력증명서는 공고일 이후 발급분이어야 한다. 경찰청 증명서를 발급할 때 1종 대형면허 발급일이 나오도록 면허경력 조회기간을 설정해야 한다. 근무 기간은 12월 21일부터 2027년 4월 30일까지로 공고됐으며 기상 여건에 따라 달라질 수 있다.",
+      "## 이메일·우편·방문 가운데 한 방식 선택",
+      "우편은 마감일까지 도착한 원서만 인정한다. 이메일은 스팸 차단 인증 안내를 받았을 때 인증까지 마쳐야 한다. 정해진 입사지원서와 역량기술서, 개인정보 동의서를 내고 전화로 접수 여부를 확인하는 절차도 공고에 나와 있다.",
+      "공고상 시급은 1만2790원이며, 기본 근무는 오전 9시부터 오후 6시까지 하루 8시간, 주 5일이다. 기상 상황에 따라 연장근로가 발생할 수 있고 공고는 연장근로 시 대기시간에도 급여를 지급한다고 적었다.",
+      "## 출처 메모",
+      "- 한국도로공사 알리오 채용공고·서식: https://job.alio.go.kr/recruitview.do?idx=307471 - 알리오 첨부 양양지사 채용공고문 원본: https://www.alio.go.kr/download/download.json?fileNo=3090341"
+    ],
+    "category": "labor",
+    "author": {
+      "name": "유승현",
+      "role": "사회부 기자"
+    },
+    "publishedAt": "2026-11-30T06:34:00Z",
+    "reporting": "desk",
+    "verificationNote": "기관 공고 상세와 첨부 원문을 대조해 접수 일정과 주요 요건을 확인했다.",
+    "addedValue": "대형면허 보유와 취득 후 경력을 나눠 설명하고 접수 방식별 유의점을 짚었다.",
+    "sourceBasis": "primary",
+    "visualType": "ai-illustration",
+    "aiRole": [
+      "research-assist",
+      "draft-assist",
+      "image"
+    ],
+    "reviewedBy": "모두일보 독립 리뷰 담당",
+    "reviewedAt": "2026-11-30T06:21:00Z",
+    "reporterInsight": "시급을 비교할 때 기본 근무시간 외에도 기상 상황에 따라 연장과 대기가 발생할 수 있음을 확인하고, 지원서에는 대형면허 취득 이후 경력을 입증할 자료를 준비해야 한다.",
+    "readerChecklist": [
+      "1종 대형면허 취득일",
+      "운전경력증명서의 조회기간",
+      "우편 도착·이메일 인증"
+    ],
+    "imageUrl": "/stock/2026-11-30-yangyang-ex-snowplow-license-and-experience.jpg",
+    "imageCaption": "AI 생성 이미지. 실제 사진이 아닙니다.",
+    "tags": [
+      "\"한국도로공사\"",
+      "\"양양\"",
+      "\"제설 운전원\"",
+      "\"1종 대형면허\"",
+      "\"기간제 채용\"",
+      "\"운전경력\"",
+      "\"공공기관\"",
+      "\"알리오\""
+    ],
+    "isBreaking": false,
+    "readCount": 0,
+    "type": "article"
+  },
+  {
+    "id": "2026-11-30-yeongyang-farming-center-electric-bid-base-amount",
+    "slug": "2026-11-30-yeongyang-farming-center-electric-bid-base-amount",
+    "title": "\"영양 스마트영농지원센터 전기공사 입찰, 기초금액 1억8046만1000원\"",
+    "summary": "\"영양군 전기공사 공고의 추정금액에는 도급자 관급자재대가 포함돼 있다. 후속 일정과 경북 본점 유지 조건을 함께 확인해야 한다.\"",
+    "body": [
+      "경북 영양군이 스마트영농지원센터 건립 전기공사 입찰을 공고했다. 추정금액은 2억6194만6000원이지만 공고상 기초금액은 1억8046만1000원이다. 차액 8148만5000원은 도급자 관급자재대다.",
+      "## 입찰서 접수는 30일 오전 10시 예정",
+      "나라장터 전자접수는 11월 30일 오전 10시부터 12월 8일 낮 12시까지로 공고됐다. 참가자격 등록 마감은 12월 7일 오후 6시다. 개찰 예정 시각은 8일 오후 1시이며 공고가 정한 재입찰 조건에 해당하면 같은 날 오후 4시에 다시 입찰을 마감한다. 재입찰 여부는 별도로 통보하지 않는다고 명시돼 있다.",
+      "## 경북 본점은 입찰 전부터 계속 유지",
+      "전기공사업 면허를 갖추고 공고일 180일 전부터 입찰일까지 경북에 본점 등 공고가 정한 사업장 소재지를 유지한 업체가 대상이다. 낙찰자는 계약 체결일까지 해당 요건을 유지해야 한다. 공동도급은 허용하지 않는다. 현장은 영양군 일월면 가곡리 일원으로 공사 기간은 착공일부터 365일이다.",
+      "## 출처 메모",
+      "- 나라장터 공고 R26BK01861376: https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861376&bidPbancOrd=000 - 영양군 입찰공고문 PDF: https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01861376&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=07"
+    ],
+    "category": "bids",
+    "author": {
+      "name": "서영호",
+      "role": "공공입찰 전담기자"
+    },
+    "publishedAt": "2026-11-30T06:34:00Z",
+    "reporting": "desk",
+    "verificationNote": "기관 공고 상세와 첨부 원문을 대조해 접수 일정과 주요 요건을 확인했다.",
+    "addedValue": "추정금액과 기초금액 차이를 관급자재대로 대조하고 지역 자격 유지 기간을 분리했다.",
+    "sourceBasis": "primary",
+    "visualType": "ai-illustration",
+    "aiRole": [
+      "research-assist",
+      "draft-assist",
+      "image"
+    ],
+    "reviewedBy": "모두일보 독립 리뷰 담당",
+    "reviewedAt": "2026-11-30T06:18:00Z",
+    "reporterInsight": "도급자 관급자재대는 추정금액과 기초금액의 차액이므로 투찰 기준을 잡을 때 기초금액부터 확인하고 본점 소재 요건과 전날 자격등록 마감을 따로 점검해야 한다.",
+    "readerChecklist": [
+      "기초금액·관급자재대 구분",
+      "전기공사업 면허",
+      "경북 소재 유지 기간"
+    ],
+    "imageUrl": "/stock/2026-11-30-yeongyang-farming-center-electric-bid-base-amount.jpg",
+    "imageCaption": "AI 생성 이미지. 실제 사진이 아닙니다.",
+    "tags": [
+      "\"영양군\"",
+      "\"전기공사\"",
+      "\"스마트영농\"",
+      "\"나라장터\"",
+      "\"관급자재\"",
+      "\"기초금액\"",
+      "\"입찰\"",
+      "\"적격심사\""
     ],
     "isBreaking": false,
     "readCount": 0,
