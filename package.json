@@ -24,6 +24,7 @@
     "release:prod": "node scripts/deploy.mjs prod",
     "report:tracking": "node scripts/tracking-report.mjs",
     "report:visibility": "node scripts/search-visibility-report.mjs",
+    "review:visibility": "node scripts/visibility-review.mjs",
     "report:reporting": "node scripts/reporting-report.mjs",
     "report:editorial": "node scripts/editorial-quality-report.mjs",
     "check:editorial": "node scripts/editorial-quality-report.mjs --strict",

@@ -69,7 +69,7 @@ test('actual metadata function retains advertising in title, OG, Twitter and por
   const code=ts.transpileModule(fn.getText(ast),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2020}}).outputText;
   for(const i of S.items){
     const a={...fm(i),category:'industry',tags:['광고'],publishedAt:S.date+' 09:00',author:{name:S.author,role:S.authorRole}},module={exports:{}};
-    vm.runInNewContext('(function(module,exports){'+code+'\n})(module,module.exports)',{module,getArticleBySlug:()=>a,absoluteUrl:v=>'https://example.com'+v,ogImageUrl:()=>'/fixture.jpg',CATEGORY_MAP:{industry:{name:'산업'}},metaDescription:()=>body,toKstIso:v=>v,ARTICLE_IMAGE_WIDTH:1200,ARTICLE_IMAGE_HEIGHT:675});
+    vm.runInNewContext('(function(module,exports){'+code+'\n})(module,module.exports)',{module,getArticleBySlug:()=>a,absoluteUrl:v=>'https://example.com'+v,ogImageUrl:()=>'/fixture.jpg',CATEGORY_MAP:{industry:{name:'산업'}},metaDescription:()=>body,toKstIso:v=>v,isSearchHidden:()=>false,ARTICLE_IMAGE_WIDTH:1200,ARTICLE_IMAGE_HEIGHT:675});
     const m=await module.exports.generateMetadata({params:Promise.resolve({slug:i.slug})});
     for(const title of [m.title,m.openGraph.title,m.twitter.title,m.other.title])assert(title.startsWith('[광고] '));assert.equal(m.authors[0].name,S.author);
   }
