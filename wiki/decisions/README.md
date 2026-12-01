@@ -63,3 +63,4 @@
 | [0005](0005-reporter-review-and-insight.md) | 공고 기사 배포 전 기자 검수와 근거 기반 해설 | 2026-08-30 | 적용됨 |
 | [0006](0006-email-obfuscation-crawl-safety.md) | 공개 이메일 링크와 Cloudflare 난독화의 크롤 안전성 | 2026-09-02 | 구현·로컬 검증 완료, 배포 대기 |
 | [0007](0007-partners-page-retirement.md) | 광고·후원 계약사 명단(/partners) 폐지와 기존 광고 표시 유지 | 2026-09-25 | 적용됨 |
+| [0008](0008-search-bad-signal-control.md) | 검색 엔진에 쌓이는 나쁜 신호 관리(출고 상한·회차 분산·보조 파일 검색 제외) | 2026-12-02 | 적용됨(1·2라운드) |
