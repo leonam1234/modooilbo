@@ -101,6 +101,22 @@
   Content-Security-Policy: base-uri 'self'; object-src 'none'; frame-ancestors 'self' https://google.com https://*.google.com https://*.googlesyndication.com https://*.doubleclick.net https://*.googleusercontent.com https://*.adtrafficquality.google; form-action 'self'
   Content-Security-Policy-Report-Only: default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self' https://google.com https://*.google.com https://*.googlesyndication.com https://*.doubleclick.net https://*.googleusercontent.com https://*.adtrafficquality.google; form-action 'self'; script-src 'self' 'unsafe-inline' https://www.clarity.ms https://www.googletagmanager.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://*.adtrafficquality.google https://static.cloudflareinsights.com https://t1.kakaocdn.net; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' https://cdn.jsdelivr.net data:; img-src 'self' data: blob: https://img.modooilbo.com https://*.google.com https://*.gstatic.com https://*.google-analytics.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.adtrafficquality.google; connect-src 'self' https://*.clarity.ms https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://api.open-meteo.com https://*.adtrafficquality.google https://*.googlesyndication.com https://cloudflareinsights.com https://kapi.kakao.com; frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://*.adtrafficquality.google https://www.google.com https://www.youtube-nocookie.com https://www.youtube.com
 
+# Next.js 화면 이동용 보조 파일(index.txt · RSC payload) — 검색 제외.
+#
+# 정적 export는 경로마다 index.html 옆에 index.txt 를 굽는다(기사만 2,700개 이상).
+# 본문 글자가 그대로 들어 있는 text/plain 이라, 검색 엔진이 주워 가면 기사와 같은 내용의
+# 얇은 중복 문서로 잡힌다(2026-12-02 실측: 네이버 앱·브라우저 요청 상위가 전부 index.txt).
+# 화면 이동(브라우저 fetch)은 이 헤더를 보지 않으므로 동작 영향 0 — 색인만 막는다.
+# robots.txt 로 막지 않는 이유: 수집 자체를 막으면 이미 색인된 것이 남고, 렌더링용 fetch 도 막힌다.
+/index.txt
+  X-Robots-Tag: noindex
+/:a/index.txt
+  X-Robots-Tag: noindex
+/:a/:b/index.txt
+  X-Robots-Tag: noindex
+/:a/:b/:c/index.txt
+  X-Robots-Tag: noindex
+
 # 자체 호스팅 폰트 — 불변 캐시 1년
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable
