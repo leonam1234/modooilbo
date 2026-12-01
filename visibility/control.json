@@ -1,0 +1,7 @@
+{
+  "note": "하루 검토 조절판. paused=true 면 새로 숨기지 않는다. dailyMax 는 하루 최대 편수(주 100~150편 = 하루 20편 안팎). guardDropRatio 는 최근 3일 검색 봇 수가 그 앞 14일 하루 평균의 이 비율 아래로 떨어지면 멈추는 선.",
+  "paused": false,
+  "dailyMax": 20,
+  "minAgeDays": 90,
+  "guardDropRatio": 0.6
+}

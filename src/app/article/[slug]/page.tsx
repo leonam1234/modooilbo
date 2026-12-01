@@ -10,6 +10,7 @@ import { formatKoreanDateTime, toKstIso } from "@/lib/utils";
 import { ArticleCard } from "@/components/ArticleCard";
 import { RankingList } from "@/components/RankingList";
 import { AdSlot } from "@/components/AdSlot";
+import { isSearchHidden } from "@/lib/visibility";
 import { ArticleActions } from "@/components/ArticleActions";
 import { CommentSection } from "@/components/CommentSection";
 import { ListenButton } from "@/components/ListenButton";
@@ -93,6 +94,8 @@ export async function generateMetadata({
     // "기사제목 | 모두일보"(연합뉴스 관례). other를 여기서 정의하면 루트 layout의 other가
     // 통째로 덮이므로(얕은 병합) title을 빼먹으면 안 된다.
     other: { title: `${a.title} | 모두일보`, news_keywords: a.tags.join(", ") },
+    // 검색 제외 목록(visibility/noindex.json)에 오른 옛 글 — 색인만 빼고 링크는 따라가게 둔다.
+    ...(isSearchHidden(a.slug) ? { robots: { index: false, follow: true } } : {}),
   };
 }
 

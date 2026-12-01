@@ -5,6 +5,7 @@ import { getByCategory } from "./queries";
 import { REPORTERS, REPORTER_INDEXABLE } from "./reporters";
 import { SITE } from "./site";
 import { EDITORIAL_SERIES } from "./editorial-series";
+import { isSearchHidden } from "./visibility";
 
 /**
  * 사이트맵 조각 구성 — 단일 sitemap.xml이 규격 상한(URL 50,000개 / 압축 전 50MB)에
@@ -129,7 +130,8 @@ export function pageEntries(): Entry[] {
 }
 
 export function articleEntries(year: string): Entry[] {
-  return articlesOfYear(year).map((a) => ({
+  // 검색 제외 글은 사이트맵에서도 뺀다 — noindex 글이 사이트맵에 남으면 신호가 엇갈린다.
+  return articlesOfYear(year).filter((a) => !isSearchHidden(a.slug)).map((a) => ({
     loc: `${SITE.url}/article/${a.slug}/`,
     lastmod: toUtc(a.updatedAt ?? a.publishedAt),
     changefreq: "weekly",
