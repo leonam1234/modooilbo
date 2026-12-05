@@ -1,85 +1,110 @@
 {
   "note": "검색에서만 빼는 기사 목록(주소·본문은 그대로). 하루 검토(scripts/visibility-review.mjs)가 채운다. 되돌리기 = 줄 삭제 뒤 배포. slug = 기사 파일 이름(.md 뺀 것). 근거: wiki/decisions/0008.",
   "slugs": {
-    "2026-08-15-canada-manufacturing-sales-june-up-0-1-2026": {
-      "at": "2026-12-02",
-      "category": "world"
-    },
-    "2026-08-15-canada-wholesale-sales-june-up-2-8-2026": {
-      "at": "2026-12-02",
-      "category": "world"
-    },
-    "2026-08-16-uk-q2-gdp-0-4-services-2026": {
-      "at": "2026-12-02",
-      "category": "world"
-    },
-    "2026-08-16-us-july-retail-food-sales-down-0-6-2026": {
-      "at": "2026-12-02",
-      "category": "world"
-    },
-    "2026-08-17-tropical-storm-lala-hawaii-warnings-aug17-2026": {
-      "at": "2026-12-02",
-      "category": "world"
-    },
-    "2026-08-17-vanuatu-port-olry-magnitude-6-1-earthquake-2026": {
-      "at": "2026-12-02",
-      "category": "world"
-    },
-    "2026-08-18-australia-june-visitor-arrivals-down-9-2-2026": {
-      "at": "2026-12-02",
-      "category": "world"
-    },
-    "2026-08-18-hong-kong-sports-gdp-70bn-2024-2026": {
-      "at": "2026-12-02",
-      "category": "world"
-    },
-    "2026-08-19-australia-active-businesses-2m814778-2026": {
-      "at": "2026-12-02",
-      "category": "world"
-    },
-    "2026-08-19-uk-vacancies-707k-may-july-2026": {
-      "at": "2026-12-02",
-      "category": "world"
-    },
-    "2026-08-20-australia-wage-price-index-june-quarter-3-2-2026": {
-      "at": "2026-12-02",
-      "category": "world"
-    },
-    "2026-08-20-uk-july-cpih-up-3-1-cpi-2-9-2026": {
-      "at": "2026-12-02",
-      "category": "world"
-    },
-    "2026-08-21-canada-korean-visitors-cad-analysis-june-2026": {
-      "at": "2026-12-02",
-      "category": "world"
-    },
-    "2026-08-22-new-zealand-july-trade-korea-imports-2026": {
-      "at": "2026-12-02",
-      "category": "world"
-    },
-    "2026-08-23-japan-ibaraki-m59-shindo5lower-2026": {
-      "at": "2026-12-02",
-      "category": "world"
-    },
-    "2026-08-24-canada-june-retail-online-sales-2026": {
-      "at": "2026-12-02",
-      "category": "world"
-    },
-    "2026-08-24-uk-july-retail-volume-online-share-2026": {
-      "at": "2026-12-02",
-      "category": "world"
-    },
-    "2026-08-25-malta-q2-services-turnover-up-7-6-2026": {
-      "at": "2026-12-02",
-      "category": "world"
-    },
-    "2026-08-25-singapore-july-core-inflation-two-percent-2026": {
-      "at": "2026-12-02",
-      "category": "world"
-    },
     "2026-08-26-eu-q2-goods-trade-deficit-21-8b-euro-2026": {
       "at": "2026-12-02",
       "category": "world"
+    },
+    "2026-08-14-unesco-esd-session-proposals-aug31-2026": {
+      "at": "2026-12-05",
+      "category": "world"
+    },
+    "2026-08-14-us-july-ppi-flat-goods-down-services-up-2026": {
+      "at": "2026-12-05",
+      "category": "world"
+    },
+    "2026-08-27-jrc-chocolate-authenticity-reference-material-erm-bd801": {
+      "at": "2026-12-05",
+      "category": "world"
+    },
+    "2026-08-27-us-july-durable-goods-orders-rise-2026": {
+      "at": "2026-12-05",
+      "category": "world"
+    },
+    "2026-08-28-eia-daily-prices-wti-brent-20260827": {
+      "at": "2026-12-05",
+      "category": "world"
+    },
+    "2026-08-28-eu-streaming-subscriptions-32p7": {
+      "at": "2026-12-05",
+      "category": "world"
+    },
+    "2026-08-29-eu-trade-deficit-21-8b-q2-2026": {
+      "at": "2026-12-05",
+      "category": "world"
+    },
+    "2026-08-29-who-drc-ebola-pheic-aug28-2026": {
+      "at": "2026-12-05",
+      "category": "world"
+    },
+    "2026-08-30-abs-household-spending-jul-2026": {
+      "at": "2026-12-05",
+      "category": "world"
+    },
+    "2026-08-30-abs-regional-population-age-sex-2025": {
+      "at": "2026-12-05",
+      "category": "world"
+    },
+    "2026-08-31-canada-q2-real-gdp-up-0-8-2026": {
+      "at": "2026-12-05",
+      "category": "world"
+    },
+    "2026-08-31-us-july-personal-income-pce-prices-2026": {
+      "at": "2026-12-05",
+      "category": "world"
+    },
+    "2026-09-01-canada-business-cost-obstacles-q3-2026": {
+      "at": "2026-12-05",
+      "category": "world"
+    },
+    "2026-09-01-germany-august-inflation-energy-2026": {
+      "at": "2026-12-05",
+      "category": "world"
+    },
+    "2026-09-02-eu-tourism-nights-h1-1321m-2026": {
+      "at": "2026-12-05",
+      "category": "world"
+    },
+    "2026-09-02-global-older-population-19-6-2060": {
+      "at": "2026-12-05",
+      "category": "world"
+    },
+    "2026-09-03-australia-gdp-q2-0-4-saving-6-5-2026": {
+      "at": "2026-12-05",
+      "category": "world"
+    },
+    "2026-09-03-eu-household-expenses-food-housing-transport-46-2026": {
+      "at": "2026-12-05",
+      "category": "world"
+    },
+    "2026-09-04-canada-july-trade-surplus-769m-2026": {
+      "at": "2026-12-05",
+      "category": "world"
+    },
+    "2026-09-04-eu-tertiary-attainment-44-8-2025": {
+      "at": "2026-12-05",
+      "category": "world"
     }
+  },
+  "restored": {
+    "2026-08-15-canada-manufacturing-sales-june-up-0-1-2026": "2026-12-05",
+    "2026-08-15-canada-wholesale-sales-june-up-2-8-2026": "2026-12-05",
+    "2026-08-16-uk-q2-gdp-0-4-services-2026": "2026-12-05",
+    "2026-08-16-us-july-retail-food-sales-down-0-6-2026": "2026-12-05",
+    "2026-08-17-tropical-storm-lala-hawaii-warnings-aug17-2026": "2026-12-05",
+    "2026-08-17-vanuatu-port-olry-magnitude-6-1-earthquake-2026": "2026-12-05",
+    "2026-08-18-australia-june-visitor-arrivals-down-9-2-2026": "2026-12-05",
+    "2026-08-18-hong-kong-sports-gdp-70bn-2024-2026": "2026-12-05",
+    "2026-08-19-australia-active-businesses-2m814778-2026": "2026-12-05",
+    "2026-08-19-uk-vacancies-707k-may-july-2026": "2026-12-05",
+    "2026-08-20-australia-wage-price-index-june-quarter-3-2-2026": "2026-12-05",
+    "2026-08-20-uk-july-cpih-up-3-1-cpi-2-9-2026": "2026-12-05",
+    "2026-08-21-canada-korean-visitors-cad-analysis-june-2026": "2026-12-05",
+    "2026-08-22-new-zealand-july-trade-korea-imports-2026": "2026-12-05",
+    "2026-08-23-japan-ibaraki-m59-shindo5lower-2026": "2026-12-05",
+    "2026-08-24-canada-june-retail-online-sales-2026": "2026-12-05",
+    "2026-08-24-uk-july-retail-volume-online-share-2026": "2026-12-05",
+    "2026-08-25-malta-q2-services-turnover-up-7-6-2026": "2026-12-05",
+    "2026-08-25-singapore-july-core-inflation-two-percent-2026": "2026-12-05"
   }
 }
