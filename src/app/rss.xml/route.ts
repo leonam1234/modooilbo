@@ -5,6 +5,7 @@ import { ALL_ARTICLES } from "@/lib/news";
 import { CATEGORY_MAP } from "@/lib/categories";
 import { SITE, SITE_DESCRIPTION, absoluteUrl } from "@/lib/site";
 import { ogImageUrl } from "@/lib/stock";
+import { isSearchHidden } from "@/lib/visibility";
 import { esc } from "@/lib/xml";
 
 // 정적 export: 빌드 시 out/rss.xml 로 프리렌더(동적 아님)
@@ -48,7 +49,7 @@ function rfc822Kst(iso: string): string {
 
 export function GET() {
   // 광고(sponsor)는 뉴스 피드에 싣지 않는다 — news-sitemap과 같은 이유(2026-08-19).
-  const sorted = [...ALL_ARTICLES].filter((a) => !a.sponsor).sort(
+  const sorted = [...ALL_ARTICLES].filter((a) => !a.sponsor && !isSearchHidden(a.slug)).sort(
     (a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime(),
   );
   const items = sorted
@@ -59,6 +60,13 @@ export function GET() {
       const rawImg = ogImageUrl(a);
       const img = absoluteUrl(rawImg);
       const bytes = enclosureBytes(rawImg);
+      // 자체 취재·편집 원고만 전문을 제공한다. 외부 제공분은 요약으로 연결한다.
+      const fullText = a.reporting === "direct" || a.reporting === "desk"
+        ? a.body.map((line) => {
+            const heading = line.match(/^#{2,3}\s+(.+)$/);
+            return heading ? `<h2>${esc(heading[1])}</h2>` : `<p>${esc(line)}</p>`;
+          }).join("\n")
+        : "";
       const enclosure =
         bytes === null
           ? ""
@@ -67,7 +75,7 @@ export function GET() {
       <title>${esc(a.title)}</title>
       <link>${url}</link>
       <guid isPermaLink="true">${url}</guid>
-      <description>${esc(a.summary)}</description>
+      <description>${esc(a.summary)}</description>${fullText ? `\n      <content:encoded>${esc(fullText)}</content:encoded>` : ""}
       <category>${esc(cat)}</category>
       <dc:creator>${esc(a.author.name)}</dc:creator>${enclosure}
       <pubDate>${rfc822Kst(a.publishedAt)}</pubDate>
@@ -76,7 +84,7 @@ export function GET() {
     .join("\n");
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/">
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
     <title>모두일보</title>
     <link>${SITE.url}</link>
