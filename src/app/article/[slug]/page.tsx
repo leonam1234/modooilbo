@@ -110,7 +110,7 @@ export default async function ArticlePage({
 
   const reporter = getReporterByName(article.author.name);
   const cat = CATEGORY_MAP[article.category];
-  const related = getRelated(article, 4);
+  const related = getRelated(article, 6);
   const { prev, next } = getPrevNext(article);
   const readMinutes = Math.max(1, Math.round(article.body.join(" ").length / 600));
   const articleUrl = `${SITE.url}/article/${article.slug}/`;

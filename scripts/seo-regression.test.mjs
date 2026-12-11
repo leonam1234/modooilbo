@@ -209,3 +209,33 @@ test("exported articles use one description across standard, portal and social m
   assert.ok(checked > 0, "article export must not be empty");
   assert.equal(failures.length, 0, `${failures.length} inconsistent articles; examples: ${failures.slice(0, 3).join(", ")}`);
 });
+
+test("news-sitemap route keeps Google News 48-hour build window and filters hidden slugs", async () => {
+  const source = await readFile(path.join(ROOT, "src/app/news-sitemap.xml/route.ts"), "utf8");
+  assert.match(source, /const\s+WINDOW\s*=\s*48\s*\*\s*60\s*\*\s*60\s*\*\s*1000\s*;/);
+  assert.match(source, /!isSearchHidden\(a\.slug\)/);
+});
+
+test("exported sitemaps split articles by descending month, sort newest-first, and exclude internal test slug", {
+  skip: !existsSync(path.join(ROOT, "out/sitemap.xml")),
+}, async () => {
+  const indexXml = await readFile(path.join(ROOT, "out/sitemap.xml"), "utf8");
+  const locs = [...indexXml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, loc]) => loc);
+  const monthLocs = locs.filter((loc) => /\/sitemap-articles\/\d{4}-\d{2}\/sitemap\.xml$/.test(loc));
+  assert.ok(monthLocs.length >= 1, "monthly article sitemaps must be listed in sitemap.xml");
+  const months = monthLocs.map((loc) => loc.match(/\/sitemap-articles\/(\d{4}-\d{2})\/sitemap\.xml$/)[1]);
+  assert.deepEqual(months, [...months].sort().reverse(), "monthly sitemaps must be ordered newest-first");
+
+  const newestMonthFile = path.join(ROOT, "out/sitemap-articles", months[0], "sitemap.xml");
+  const newestXml = await readFile(newestMonthFile, "utf8");
+  const lastmods = [...newestXml.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)].map(([, iso]) => Date.parse(iso));
+  assert.ok(lastmods.length > 0, "newest monthly sitemap must have entries");
+  for (let i = 1; i < lastmods.length; i++) {
+    assert.ok(lastmods[i - 1] >= lastmods[i], "article sitemap entries must be ordered newest-first");
+  }
+
+  for (const m of months) {
+    const xml = await readFile(path.join(ROOT, "out/sitemap-articles", m, "sitemap.xml"), "utf8");
+    assert.ok(!xml.includes("2026-06-30-agent-publishing-test"), "internal test slug must not appear in article sitemaps");
+  }
+});

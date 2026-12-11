@@ -2,6 +2,7 @@ import type { Article, CategorySlug } from "./types";
 import { ALL_ARTICLES as ARTICLES } from "./news";
 import { isBizCategory } from "./categories";
 import { bodyWithoutEditorialDisclosures } from "./seo";
+import { isSearchHidden } from "./visibility";
 
 // 종합뉴스 홈 히어로/서브리드/속보는 종합뉴스 축만 노출한다(사업 축=정부지원금 등이 대문
 // 톱기사·속보 티커를 점유해 종합뉴스 톤을 흐리지 않도록). 사업 축 기사는 홈의 별도 '기업 데이터'
@@ -163,13 +164,50 @@ export function getThreeLineSummary(article: Article): string[] {
   return lines;
 }
 
-export function getRelated(article: Article, count = 4): Article[] {
-  const sameCat = getAllArticles().filter(
-    (a) => a.id !== article.id && a.category === article.category,
+export function getRelated(article: Article, count = 6): Article[] {
+  const pool = getAllArticles().filter(
+    (a) => a.id !== article.id && !a.sponsor && !isSearchHidden(a.slug),
   );
-  if (sameCat.length >= count) return sameCat.slice(0, count);
-  const others = getAllArticles().filter(
-    (a) => a.id !== article.id && a.category !== article.category,
-  );
-  return [...sameCat, ...others].slice(0, count);
+  if (pool.length <= count) return pool;
+
+  const tagSet = new Set(article.tags.map((t) => t.trim().toLowerCase()).filter(Boolean));
+  const targetTime = new Date(article.publishedAt).getTime();
+  const DAY_MS = 24 * 60 * 60 * 1000;
+
+  const picked: Article[] = [];
+  const chosenIds = new Set<string>();
+
+  // 1) 같은 카테고리 최신 기사 최대 2건 확보(신규 발행분 내부링크 집중 공급)
+  const freshInCategory = pool.filter((a) => a.category === article.category).slice(0, Math.min(2, count));
+  for (const a of freshInCategory) {
+    picked.push(a);
+    chosenIds.add(a.id);
+  }
+
+  // 2) 주제(공유 태그·시리즈·카테고리) 및 시기 근접도 기반으로 나머지 슬롯 충원
+  const remaining = count - picked.length;
+  if (remaining > 0) {
+    const scored = pool
+      .filter((a) => !chosenIds.has(a.id))
+      .map((a) => {
+        let sharedTags = 0;
+        for (const t of a.tags) {
+          if (tagSet.has(t.trim().toLowerCase())) sharedTags++;
+        }
+        const sameSeries = article.series && a.series === article.series ? 1 : 0;
+        const sameCat = a.category === article.category ? 1 : 0;
+        const daysApart = Math.abs(targetTime - new Date(a.publishedAt).getTime()) / DAY_MS;
+        // 가까울수록 최대 +3점(30일 이내 완만 감쇠) — 같은 시기 묶음 기사 간 양방향 크롤 경로 형성
+        const proximity = Math.max(0, 3 - daysApart / 10);
+        const score = sharedTags * 12 + sameSeries * 10 + sameCat * 6 + proximity;
+        return { article: a, score };
+      })
+      .sort((x, y) => y.score - x.score || byNewest(x.article, y.article));
+
+    for (const item of scored.slice(0, remaining)) {
+      picked.push(item.article);
+    }
+  }
+
+  return picked;
 }

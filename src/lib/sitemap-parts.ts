@@ -11,13 +11,18 @@ import { isSearchHidden } from "./visibility";
  * 사이트맵 조각 구성 — 단일 sitemap.xml이 규격 상한(URL 50,000개 / 압축 전 50MB)에
  * 부딪히지 않도록 인덱스 + 조각 구조로 나눈다.
  *
- * /sitemap.xml                  ← 인덱스(조각 목록만)
- * /sitemap-pages.xml            ← 홈·정책·카테고리 목록(페이지네이션 포함)
- * /sitemap-articles/<연도>/     ← 해당 연도 기사
- *
- * 연도로 쪼개는 이유: 하루 24편 기준 연 약 8,800편이라 한 조각이 상한의 1/5을 넘지 않고,
- * 지난 연도 조각은 내용이 굳어 검색엔진이 재크롤링할 이유가 줄어든다.
+ * /sitemap.xml                         ← 인덱스(최신 월 조각부터 내림차순)
+ * /sitemap-pages.xml                   ← 홈·정책·카테고리 목록(페이지네이션 포함)
+ * /sitemap-articles/<YYYY-MM>/sitemap.xml ← 월별 기사(최신 발행순 정렬)
+ * /sitemap-articles/<YYYY>/sitemap.xml    ← 구 연도 경로 호환용(인덱스 미등재, 404 방지)
  */
+
+const byNewestPublished = (a: { publishedAt: string }, b: { publishedAt: string }) =>
+  new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime();
+
+export function indexableArticles() {
+  return ALL_ARTICLES.filter((a) => !isSearchHidden(a.slug)).sort(byNewestPublished);
+}
 
 /** publishedAt은 KST 벽시계-as-Z 규약 — 9시간 빼서 실제 UTC로 보정한다. */
 export function toUtc(iso: string): Date {
@@ -28,13 +33,26 @@ export function articleYear(a: { publishedAt: string }): string {
   return a.publishedAt.slice(0, 4);
 }
 
-/** 기사가 존재하는 연도(내림차순) — 인덱스와 generateStaticParams가 공유한다. */
+export function articleMonth(a: { publishedAt: string }): string {
+  return a.publishedAt.slice(0, 7);
+}
+
+/** 기사가 존재하는 연도(내림차순) — 레거시 경로 호환용. */
 export function articleYears(): string[] {
-  return [...new Set(ALL_ARTICLES.map(articleYear))].sort().reverse();
+  return [...new Set(indexableArticles().map(articleYear))].sort().reverse();
+}
+
+/** 기사가 존재하는 연-월(내림차순, 예: 2026-12 → 2026-07) — 인덱스와 generateStaticParams가 공유한다. */
+export function articleMonths(): string[] {
+  return [...new Set(indexableArticles().map(articleMonth))].sort().reverse();
 }
 
 export function articlesOfYear(year: string) {
-  return ALL_ARTICLES.filter((a) => articleYear(a) === year);
+  return indexableArticles().filter((a) => articleYear(a) === year);
+}
+
+export function articlesOfMonth(month: string) {
+  return indexableArticles().filter((a) => articleMonth(a) === month);
 }
 
 export const STATIC_PATHS = [
@@ -129,9 +147,10 @@ export function pageEntries(): Entry[] {
   return [...statics, ...categories, ...reporters, ...seriesPages];
 }
 
-export function articleEntries(year: string): Entry[] {
-  // 검색 제외 글은 사이트맵에서도 뺀다 — noindex 글이 사이트맵에 남으면 신호가 엇갈린다.
-  return articlesOfYear(year).filter((a) => !isSearchHidden(a.slug)).map((a) => ({
+export function articleEntries(period: string): Entry[] {
+  // 검색 제외 글은 indexableArticles() 단계에서 이미 걸러진다 — noindex 글이 사이트맵에 남으면 신호가 엇갈린다.
+  const list = /^\d{4}-\d{2}$/.test(period) ? articlesOfMonth(period) : articlesOfYear(period);
+  return list.map((a) => ({
     loc: `${SITE.url}/article/${a.slug}/`,
     lastmod: toUtc(a.updatedAt ?? a.publishedAt),
     changefreq: "weekly",

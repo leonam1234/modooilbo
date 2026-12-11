@@ -8,7 +8,12 @@ import data from "../../visibility/noindex.json";
  * `publishedAt`·본문 불변 원칙(wiki/09 §4)을 흐린다. 목록 한 파일이면 하루 20줄 diff로 끝난다.
  * 근거·조건: wiki/decisions/0008-search-bad-signal-control.md 3라운드.
  */
-const HIDDEN = new Set(Object.keys((data as { slugs: Record<string, unknown> }).slugs));
+// 초기 발행 파이프라인 점검용 내부 테스트 슬러그는 항상 검색 색인 대상에서 제외한다(파일·URL은 보존).
+const INTERNAL_TEST_SLUGS = ["2026-06-30-agent-publishing-test"];
+const HIDDEN = new Set([
+  ...INTERNAL_TEST_SLUGS,
+  ...Object.keys((data as { slugs: Record<string, unknown> }).slugs),
+]);
 
 export function isSearchHidden(slug: string): boolean {
   return HIDDEN.has(slug);

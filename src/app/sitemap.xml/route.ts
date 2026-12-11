@@ -1,32 +1,33 @@
 import { SITE } from "@/lib/site";
-import { articleYears, articlesOfYear, toUtc } from "@/lib/sitemap-parts";
-import { ALL_ARTICLES } from "@/lib/news";
+import { articleMonths, articlesOfMonth, indexableArticles, toUtc } from "@/lib/sitemap-parts";
 import { esc } from "@/lib/xml";
 
 /**
  * 사이트맵 인덱스 — URL을 직접 담지 않고 조각 사이트맵만 가리킨다.
- * 단일 사이트맵은 URL 50,000개 / 압축 전 50MB가 규격 상한이라, 기사가 쌓이면 반드시 넘는다.
- * 지금 인덱스로 바꿔두면 그 시점에 robots.txt·검색엔진 등록을 다시 건드릴 필요가 없다.
+ * 월별 조각을 최신 월(예: 2026-12)부터 내림차순 배치해 크롤러가 당월 신규 기사를
+ * 최우선 수집하고, 마감된 과거 월 조각은 고정 lastmod로 불필요한 재크롤링을 줄인다.
  */
 export const dynamic = "force-static";
 
 export function GET() {
+  const all = indexableArticles();
   const parts = [
-    { loc: `${SITE.url}/sitemap-pages.xml`, lastmod: undefined as Date | undefined },
-    ...articleYears().map((y) => {
-      const list = articlesOfYear(y);
+    {
+      loc: `${SITE.url}/sitemap-pages.xml`,
+      lastmod: all.length
+        ? new Date(Math.max(...all.map((a) => toUtc(a.updatedAt ?? a.publishedAt).getTime())))
+        : undefined,
+    },
+    ...articleMonths().map((m) => {
+      const list = articlesOfMonth(m);
       return {
-        loc: `${SITE.url}/sitemap-articles/${y}/sitemap.xml`,
+        loc: `${SITE.url}/sitemap-articles/${m}/sitemap.xml`,
         lastmod: list.length
           ? new Date(Math.max(...list.map((a) => toUtc(a.updatedAt ?? a.publishedAt).getTime())))
           : undefined,
       };
     }),
   ];
-  // 홈 lastmod와 같은 기준(최신 발행)을 pages 조각에도 준다
-  parts[0].lastmod = ALL_ARTICLES.length
-    ? new Date(Math.max(...ALL_ARTICLES.map((a) => toUtc(a.updatedAt ?? a.publishedAt).getTime())))
-    : undefined;
 
   const body = parts
     .map(
