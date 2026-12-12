@@ -1,39 +1,11 @@
 {
   "note": "검색에서만 빼는 기사 목록(주소·본문은 그대로). 하루 검토(scripts/visibility-review.mjs)가 채운다. 되돌리기 = 줄 삭제 뒤 배포. slug = 기사 파일 이름(.md 뺀 것). 근거: wiki/decisions/0008.",
   "slugs": {
-    "2026-08-26-eu-q2-goods-trade-deficit-21-8b-euro-2026": {
-      "at": "2026-12-02",
-      "category": "world"
-    },
     "2026-08-14-unesco-esd-session-proposals-aug31-2026": {
       "at": "2026-12-05",
       "category": "world"
     },
     "2026-08-14-us-july-ppi-flat-goods-down-services-up-2026": {
-      "at": "2026-12-05",
-      "category": "world"
-    },
-    "2026-08-27-jrc-chocolate-authenticity-reference-material-erm-bd801": {
-      "at": "2026-12-05",
-      "category": "world"
-    },
-    "2026-08-27-us-july-durable-goods-orders-rise-2026": {
-      "at": "2026-12-05",
-      "category": "world"
-    },
-    "2026-08-28-eia-daily-prices-wti-brent-20260827": {
-      "at": "2026-12-05",
-      "category": "world"
-    },
-    "2026-08-28-eu-streaming-subscriptions-32p7": {
-      "at": "2026-12-05",
-      "category": "world"
-    },
-    "2026-08-29-eu-trade-deficit-21-8b-q2-2026": {
-      "at": "2026-12-05",
-      "category": "world"
-    },
-    "2026-08-29-who-drc-ebola-pheic-aug28-2026": {
       "at": "2026-12-05",
       "category": "world"
     },
@@ -45,56 +17,8 @@
       "at": "2026-12-05",
       "category": "world"
     },
-    "2026-08-31-canada-q2-real-gdp-up-0-8-2026": {
-      "at": "2026-12-05",
-      "category": "world"
-    },
     "2026-08-31-us-july-personal-income-pce-prices-2026": {
       "at": "2026-12-05",
-      "category": "world"
-    },
-    "2026-09-01-canada-business-cost-obstacles-q3-2026": {
-      "at": "2026-12-05",
-      "category": "world"
-    },
-    "2026-09-01-germany-august-inflation-energy-2026": {
-      "at": "2026-12-05",
-      "category": "world"
-    },
-    "2026-09-02-eu-tourism-nights-h1-1321m-2026": {
-      "at": "2026-12-05",
-      "category": "world"
-    },
-    "2026-09-02-global-older-population-19-6-2060": {
-      "at": "2026-12-05",
-      "category": "world"
-    },
-    "2026-09-03-australia-gdp-q2-0-4-saving-6-5-2026": {
-      "at": "2026-12-05",
-      "category": "world"
-    },
-    "2026-09-03-eu-household-expenses-food-housing-transport-46-2026": {
-      "at": "2026-12-05",
-      "category": "world"
-    },
-    "2026-09-04-canada-july-trade-surplus-769m-2026": {
-      "at": "2026-12-05",
-      "category": "world"
-    },
-    "2026-09-04-eu-tertiary-attainment-44-8-2025": {
-      "at": "2026-12-05",
-      "category": "world"
-    },
-    "2026-09-05-bhutan-dog-rabies-elimination-who-2026": {
-      "at": "2026-12-06",
-      "category": "world"
-    },
-    "2026-09-05-wmo-very-strong-el-nino-feb2027-2026": {
-      "at": "2026-12-06",
-      "category": "world"
-    },
-    "2026-09-06-us-august-jobs-jolts-ratio-2026": {
-      "at": "2026-12-06",
       "category": "world"
     },
     "2026-07-25-kt-lotte-baseball-jul24": {
@@ -118,38 +42,6 @@
       "category": "sports"
     },
     "2026-08-15-nc-lotte-ninth-inning-9-8": {
-      "at": "2026-12-06",
-      "category": "sports"
-    },
-    "2026-08-15-samsung-hanwha-koo-ja-wook-two-homers-8-5": {
-      "at": "2026-12-06",
-      "category": "sports"
-    },
-    "2026-08-16-kia-doosan-yang-hyeonjong-kim-doyoung-6-1": {
-      "at": "2026-12-06",
-      "category": "sports"
-    },
-    "2026-08-16-kiwoom-kt-park-chanhyuk-three-run-homer-10-5": {
-      "at": "2026-12-06",
-      "category": "sports"
-    },
-    "2026-08-17-kt-kiwoom-choi-wonjun-four-hits-6-2": {
-      "at": "2026-12-06",
-      "category": "sports"
-    },
-    "2026-08-17-ssg-lg-avila-seven-scoreless-6-0": {
-      "at": "2026-12-06",
-      "category": "sports"
-    },
-    "2026-08-18-cardinals-reds-burleson-double-2-1": {
-      "at": "2026-12-06",
-      "category": "sports"
-    },
-    "2026-08-18-mariners-astros-arozarena-raleigh-homers-3-2": {
-      "at": "2026-12-06",
-      "category": "sports"
-    },
-    "2026-08-19-lg-kt-moon-jungbin-grand-slam-five-rbi-9-1": {
       "at": "2026-12-06",
       "category": "sports"
     }
@@ -176,6 +68,33 @@
     "2026-08-25-singapore-july-core-inflation-two-percent-2026": "2026-12-05",
     "2026-09-06-thailand-rubella-elimination-who-2026": "2026-12-11",
     "2026-09-07-uk-business-energy-staffing-costs-august-2026": "2026-12-11",
-    "2026-09-07-un-correct-the-map-equal-earth-resolution-2026": "2026-12-11"
+    "2026-09-07-un-correct-the-map-equal-earth-resolution-2026": "2026-12-11",
+    "2026-08-26-eu-q2-goods-trade-deficit-21-8b-euro-2026": "2026-12-12",
+    "2026-08-27-jrc-chocolate-authenticity-reference-material-erm-bd801": "2026-12-12",
+    "2026-08-27-us-july-durable-goods-orders-rise-2026": "2026-12-12",
+    "2026-08-28-eia-daily-prices-wti-brent-20260827": "2026-12-12",
+    "2026-08-28-eu-streaming-subscriptions-32p7": "2026-12-12",
+    "2026-08-29-eu-trade-deficit-21-8b-q2-2026": "2026-12-12",
+    "2026-08-29-who-drc-ebola-pheic-aug28-2026": "2026-12-12",
+    "2026-08-31-canada-q2-real-gdp-up-0-8-2026": "2026-12-12",
+    "2026-09-01-canada-business-cost-obstacles-q3-2026": "2026-12-12",
+    "2026-09-01-germany-august-inflation-energy-2026": "2026-12-12",
+    "2026-09-02-eu-tourism-nights-h1-1321m-2026": "2026-12-12",
+    "2026-09-02-global-older-population-19-6-2060": "2026-12-12",
+    "2026-09-03-australia-gdp-q2-0-4-saving-6-5-2026": "2026-12-12",
+    "2026-09-03-eu-household-expenses-food-housing-transport-46-2026": "2026-12-12",
+    "2026-09-04-canada-july-trade-surplus-769m-2026": "2026-12-12",
+    "2026-09-04-eu-tertiary-attainment-44-8-2025": "2026-12-12",
+    "2026-09-05-bhutan-dog-rabies-elimination-who-2026": "2026-12-12",
+    "2026-09-05-wmo-very-strong-el-nino-feb2027-2026": "2026-12-12",
+    "2026-09-06-us-august-jobs-jolts-ratio-2026": "2026-12-12",
+    "2026-08-15-samsung-hanwha-koo-ja-wook-two-homers-8-5": "2026-12-12",
+    "2026-08-16-kia-doosan-yang-hyeonjong-kim-doyoung-6-1": "2026-12-12",
+    "2026-08-16-kiwoom-kt-park-chanhyuk-three-run-homer-10-5": "2026-12-12",
+    "2026-08-17-kt-kiwoom-choi-wonjun-four-hits-6-2": "2026-12-12",
+    "2026-08-17-ssg-lg-avila-seven-scoreless-6-0": "2026-12-12",
+    "2026-08-18-cardinals-reds-burleson-double-2-1": "2026-12-12",
+    "2026-08-18-mariners-astros-arozarena-raleigh-homers-3-2": "2026-12-12",
+    "2026-08-19-lg-kt-moon-jungbin-grand-slam-five-rbi-9-1": "2026-12-12"
   }
 }
