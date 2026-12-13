@@ -9,18 +9,6 @@
       "at": "2026-12-05",
       "category": "world"
     },
-    "2026-08-30-abs-household-spending-jul-2026": {
-      "at": "2026-12-05",
-      "category": "world"
-    },
-    "2026-08-30-abs-regional-population-age-sex-2025": {
-      "at": "2026-12-05",
-      "category": "world"
-    },
-    "2026-08-31-us-july-personal-income-pce-prices-2026": {
-      "at": "2026-12-05",
-      "category": "world"
-    },
     "2026-07-25-kt-lotte-baseball-jul24": {
       "at": "2026-12-06",
       "category": "sports"
@@ -38,10 +26,6 @@
       "category": "sports"
     },
     "2026-08-14-samsung-kia-kang-minho-sacrifice-fly-9-8": {
-      "at": "2026-12-06",
-      "category": "sports"
-    },
-    "2026-08-15-nc-lotte-ninth-inning-9-8": {
       "at": "2026-12-06",
       "category": "sports"
     }
@@ -95,6 +79,10 @@
     "2026-08-17-ssg-lg-avila-seven-scoreless-6-0": "2026-12-12",
     "2026-08-18-cardinals-reds-burleson-double-2-1": "2026-12-12",
     "2026-08-18-mariners-astros-arozarena-raleigh-homers-3-2": "2026-12-12",
-    "2026-08-19-lg-kt-moon-jungbin-grand-slam-five-rbi-9-1": "2026-12-12"
+    "2026-08-19-lg-kt-moon-jungbin-grand-slam-five-rbi-9-1": "2026-12-12",
+    "2026-08-30-abs-household-spending-jul-2026": "2026-12-13",
+    "2026-08-30-abs-regional-population-age-sex-2025": "2026-12-13",
+    "2026-08-31-us-july-personal-income-pce-prices-2026": "2026-12-13",
+    "2026-08-15-nc-lotte-ninth-inning-9-8": "2026-12-13"
   }
 }
