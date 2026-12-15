@@ -2,14 +2,22 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 /**
- * robots: null — 루트 layout 의 robots(index, follow) 상속을 끊는다.
- * Next 15 는 /404 렌더에 <meta name="robots" content="noindex"> 를 스스로 주입하므로
- * (app-render NonIndex), 여기서 값을 또 내면 out/404.html 에 robots 메타가 2개(모순) 생긴다.
- * null 이면 자동 noindex 하나만 남는다(bare noindex 는 follow 가 기본이라 종전 의도와 같다).
- * index:false 로 덮어쓰는 안은 자동 noindex 와 합쳐 2개가 되어 버렸다.
+ * 404 전용 메타데이터 — 루트 layout 의 homepage title/description/OG/robots 상속을 끊는다.
+ * - title: 홈페이지("모두일보")와 분리해 404 페이지임을 명시.
+ * - description / openGraph / twitter: null — 루트 SITE_DESCRIPTION 이 404 응답마다 중복 노출되어
+ *   포털(네이버 서치어드바이저 등) 동일 description 경고를 유발하지 않도록 제거.
+ * - robots: null — Next 15 가 /404 렌더에 <meta name="robots" content="noindex"> 를 스스로
+ *   주입하므로(app-render NonIndex) null 로 상속만 끊어 단일 noindex 를 유지한다.
  * 같은 404.html 을 functions/partners/[[path]].ts 가 410 응답 본문으로도 쓴다.
  */
-export const metadata: Metadata = { robots: null };
+export const metadata: Metadata = {
+  title: "페이지를 찾을 수 없습니다",
+  description: null,
+  robots: null,
+  openGraph: null,
+  twitter: null,
+  other: { title: "페이지를 찾을 수 없습니다 | 모두일보" },
+};
 
 export default function NotFound() {
   return (

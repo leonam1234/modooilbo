@@ -239,3 +239,14 @@ test("exported sitemaps split articles by descending month, sort newest-first, a
     assert.ok(!xml.includes("2026-06-30-agent-publishing-test"), "internal test slug must not appear in article sitemaps");
   }
 });
+
+test("exported 404 page does not inherit homepage title or duplicate description", {
+  skip: !existsSync(path.join(ROOT, "out/404.html")),
+}, async () => {
+  const html = await readFile(path.join(ROOT, "out/404.html"), "utf8");
+  assert.match(html, /<title>페이지를 찾을 수 없습니다 \| 모두일보<\/title>/);
+  assert.doesNotMatch(html, /<meta\s+name="description"/i);
+  const robotsMatches = [...html.matchAll(/<meta\s+name="robots"\s+content="([^"]*)"/gi)];
+  assert.equal(robotsMatches.length, 1, `expected single robots meta on 404, got ${robotsMatches.length}`);
+  assert.equal(robotsMatches[0][1], "noindex");
+});
