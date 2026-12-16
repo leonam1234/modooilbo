@@ -250,3 +250,24 @@ test("exported 404 page does not inherit homepage title or duplicate description
   assert.equal(robotsMatches.length, 1, `expected single robots meta on 404, got ${robotsMatches.length}`);
   assert.equal(robotsMatches[0][1], "noindex");
 });
+
+test("exported topic hubs, sitemap-pages focus, RSS media tags, and home ItemList are intact", {
+  skip: !existsSync(path.join(ROOT, "out/sitemap-pages.xml")),
+}, async () => {
+  const pagesXml = await readFile(path.join(ROOT, "out/sitemap-pages.xml"), "utf8");
+  assert.ok(pagesXml.includes("https://modooilbo.com/topic/"), "sitemap-pages must include /topic/");
+  assert.ok(pagesXml.includes("https://modooilbo.com/topic/nara-bids/"), "sitemap-pages must include topic hubs");
+  assert.ok(!pagesXml.includes("/page/2/"), "sitemap-pages must exclude paginated /page/2+ archive bloat");
+
+  const hubHtml = await readFile(path.join(ROOT, "out/topic/nara-bids/index.html"), "utf8");
+  assert.match(hubHtml, /"CollectionPage"/);
+  assert.match(hubHtml, /"ItemList"/);
+  assert.ok(hubHtml.includes("https://modooilbo.com/topic/nara-bids/"));
+
+  const rssXml = await readFile(path.join(ROOT, "out/rss.xml"), "utf8");
+  assert.ok(rssXml.includes("<media:content "), "rss.xml must emit media:content tags");
+  assert.ok(rssXml.includes("<media:thumbnail "), "rss.xml must emit media:thumbnail tags");
+
+  const homeHtml = await readFile(path.join(ROOT, "out/index.html"), "utf8");
+  assert.ok(homeHtml.includes('"@id":"https://modooilbo.com/#latest-news"'), "homepage JSON-LD must include latest-news ItemList");
+});

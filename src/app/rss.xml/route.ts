@@ -71,13 +71,16 @@ export function GET() {
         bytes === null
           ? ""
           : `\n      <enclosure url="${esc(img)}" length="${bytes}" type="image/jpeg" />`;
+      const mediaTags = rawImg
+        ? `\n      <media:content url="${esc(img)}" medium="image" type="image/jpeg" width="1200" height="675" />\n      <media:thumbnail url="${esc(img)}" width="1200" height="675" />`
+        : "";
       return `    <item>
       <title>${esc(a.title)}</title>
       <link>${url}</link>
       <guid isPermaLink="true">${url}</guid>
       <description>${esc(a.summary)}</description>${fullText ? `\n      <content:encoded>${esc(fullText)}</content:encoded>` : ""}
       <category>${esc(cat)}</category>
-      <dc:creator>${esc(a.author.name)}</dc:creator>${enclosure}
+      <dc:creator>${esc(a.author.name)}</dc:creator>${enclosure}${mediaTags}
       <pubDate>${rfc822Kst(a.publishedAt)}</pubDate>
     </item>`;
     })

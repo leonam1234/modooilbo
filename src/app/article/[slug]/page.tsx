@@ -34,6 +34,7 @@ import { getReporterByName } from "@/lib/reporters";
 import { SITE, absoluteUrl } from "@/lib/site";
 import { CONTENT_USE_POLICY } from "@/lib/content-use-policy";
 import { getEditorialSeries } from "@/lib/editorial-series";
+import { getTopicForTag, getTopicsForArticle } from "@/lib/topics";
 import JsonLd from "@/components/JsonLd";
 import { PortalMeta } from "@/components/PortalMeta";
 import { PlainEmailLink, PUBLIC_EMAILS } from "@/components/PlainEmail";
@@ -116,6 +117,7 @@ export default async function ArticlePage({
   const articleUrl = `${SITE.url}/article/${article.slug}/`;
   const imageUrl = absoluteUrl(displayImageUrl(article));
   const editorialSeries = getEditorialSeries(article.series);
+  const articleTopics = getTopicsForArticle(article);
 
   const isOpinion = article.type === "opinion" || article.category === "opinion";
   const wordCount = article.body.join(" ").trim().split(/\s+/).filter(Boolean).length;
@@ -168,6 +170,18 @@ export default async function ArticlePage({
       },
     },
     articleSection: cat?.name,
+    ...(article.tags.length
+      ? {
+          about: article.tags.slice(0, 5).map((t) => ({
+            "@type": "Thing",
+            name: t,
+          })),
+        }
+      : {}),
+    speakable: {
+      "@type": "SpeakableSpecification",
+      cssSelector: ["h1"],
+    },
     ...(editorialSeries
       ? {
           isPartOf: {
@@ -350,20 +364,46 @@ export default async function ArticlePage({
               태그·댓글보다 앞에 둔다. 다 읽자마자 무엇을 읽었는지 알아야 한다. */}
           {article.sponsor && <SponsorFooter sponsor={article.sponsor} disclosure={article.sponsorDisclosure} />}
 
-          <div className="mt-8 flex flex-wrap gap-2">
-            {article.tags.map((t) => (
-              <Link
-                key={t}
-                href={`/search?q=${encodeURIComponent(t)}`}
-                // 검색 결과 페이지로 크롤러를 보내지 않는다 — 태그 링크가 기사당 10개씩 쌓여
-                // 산출물에 고유 검색 URL이 6,350개 생기고, 구글이 실제로 1,479개를 크롤해
-                // 크롤 예산을 태웠다(2026-08-18 GSC 확인). robots.txt 차단과 이중 방어.
-                rel="nofollow"
-                className="rounded-full bg-ink-100 px-3 py-1 text-sm text-ink-600 transition-colors hover:bg-signal-50 hover:text-signal-700 dark:bg-ink-800 dark:text-ink-300"
-              >
-                #{t}
-              </Link>
-            ))}
+          {articleTopics.length > 0 && (
+            <div className="mt-8 flex flex-wrap items-center gap-2 rounded-lg border border-ink-200/80 bg-ink-50/70 px-4 py-3 dark:border-ink-800 dark:bg-ink-900/60">
+              <span className="text-xs font-bold text-ink-500 dark:text-ink-400">주제 허브</span>
+              {articleTopics.map((hub) => (
+                <Link
+                  key={hub.slug}
+                  href={`/topic/${hub.slug}/`}
+                  className="rounded-full bg-white px-3 py-1 text-xs font-semibold text-signal-700 ring-1 ring-ink-200 transition-colors hover:bg-signal-50 hover:ring-signal-400 dark:bg-ink-800 dark:text-signal-400 dark:ring-ink-700"
+                >
+                  {hub.name} →
+                </Link>
+              ))}
+            </div>
+          )}
+
+          <div className="mt-6 flex flex-wrap gap-2">
+            {article.tags.map((t) => {
+              const hub = getTopicForTag(t);
+              return hub ? (
+                <Link
+                  key={t}
+                  href={`/topic/${hub.slug}/`}
+                  className="rounded-full bg-ink-100 px-3 py-1 text-sm text-ink-700 transition-colors hover:bg-signal-50 hover:text-signal-700 dark:bg-ink-800 dark:text-ink-200"
+                >
+                  #{t}
+                </Link>
+              ) : (
+                <Link
+                  key={t}
+                  href={`/search?q=${encodeURIComponent(t)}`}
+                  // 검색 결과 페이지로 크롤러를 보내지 않는다 — 태그 링크가 기사당 10개씩 쌓여
+                  // 산출물에 고유 검색 URL이 6,350개 생기고, 구글이 실제로 1,479개를 크롤해
+                  // 크롤 예산을 태웠다(2026-08-18 GSC 확인). robots.txt 차단과 이중 방어.
+                  rel="nofollow"
+                  className="rounded-full bg-ink-100 px-3 py-1 text-sm text-ink-600 transition-colors hover:bg-signal-50 hover:text-signal-700 dark:bg-ink-800 dark:text-ink-300"
+                >
+                  #{t}
+                </Link>
+              );
+            })}
           </div>
 
           <div className="mt-6 border-t border-ink-100 pt-4 text-xs leading-relaxed text-ink-500 dark:text-ink-400 dark:border-ink-800">
@@ -495,7 +535,7 @@ export default async function ArticlePage({
         <aside className="space-y-10">
           <RankingList
             count={6}
-            pool={getMostRead(60).map((a) => ({ id: a.id, slug: a.slug, title: a.title, category: a.category, sponsor: a.sponsor }))}
+            pool={getMostRead(20).map((a) => ({ id: a.id, slug: a.slug, title: a.title, category: a.category, sponsor: a.sponsor }))}
           />
           <RecentArticles excludeId={article.id} />
           <div className="glass-card rounded-xl border border-ink-200 p-6 dark:border-ink-800">

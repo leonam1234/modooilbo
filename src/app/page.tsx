@@ -6,6 +6,8 @@ import { BizSectionGroup } from "@/components/BizSectionGroup";
 import { SectionBlock } from "@/components/SectionBlock";
 import { RankingList } from "@/components/RankingList";
 import { getMostRead } from "@/lib/queries";
+import { ALL_ARTICLES } from "@/lib/news";
+import { isSearchHidden } from "@/lib/visibility";
 import { NewsletterCTA } from "@/components/NewsletterCTA";
 import { Reveal } from "@/components/Reveal";
 import JsonLd from "@/components/JsonLd";
@@ -22,6 +24,11 @@ const HOME_SOCIAL_DESCRIPTION = "모두를 위한 신뢰의 뉴스, 모두일보
 //   이름을 "모두일보"로 단일 인식하게 하기 위함(SEO 이름 인식 정합).
 // - 법인명은 브랜드명과 별도로 legalName("주식회사 모두일보")에만 둔다.
 // - url·@id의 도메인(modooilbo.com)은 유지.
+const latestHomeArticles = [...ALL_ARTICLES]
+  .filter((a) => !a.sponsor && !isSearchHidden(a.slug))
+  .sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime())
+  .slice(0, 12);
+
 const siteGraphLd = {
   "@context": "https://schema.org",
   "@graph": [
@@ -65,6 +72,18 @@ const siteGraphLd = {
         target: `${SITE.url}/search/?q={search_term_string}`,
         "query-input": "required name=search_term_string",
       },
+    },
+    {
+      "@type": "ItemList",
+      "@id": `${SITE.url}/#latest-news`,
+      name: "모두일보 최신 뉴스",
+      itemListOrder: "https://schema.org/ItemListOrderDescending",
+      itemListElement: latestHomeArticles.map((a, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        url: `${SITE.url}/article/${a.slug}/`,
+        name: a.title,
+      })),
     },
   ],
 };
@@ -117,7 +136,7 @@ export default function Home() {
           <aside className="space-y-8">
             <RankingList
               count={10}
-              pool={getMostRead(60).map((a) => ({ id: a.id, slug: a.slug, title: a.title, category: a.category, sponsor: a.sponsor }))}
+              pool={getMostRead(20).map((a) => ({ id: a.id, slug: a.slug, title: a.title, category: a.category, sponsor: a.sponsor }))}
             />
 
             <div className="rounded-xl border border-ink-200 bg-ink-50 p-6 dark:border-ink-800 dark:bg-ink-900">

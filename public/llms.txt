@@ -22,6 +22,9 @@
 
 ## 바로가기
 
+- [주제별 모아보기](https://modooilbo.com/topic/): 나라장터 공공입찰·공공기관 채용·중소기업 정부지원금·DART 공급계약·AI·식약처·부동산·복지 등 16개 핵심 주제 허브
+- [RSS 피드](https://modooilbo.com/rss.xml): 최신 50편 전문·이미지 포함 RSS 2.0
+- [사이트맵 인덱스](https://modooilbo.com/sitemap.xml): 월별 최신순 기사 사이트맵 및 핵심 허브 목록
 - [기사 검색](https://modooilbo.com/search/): 전체 기사 검색
 - [회사 소개](https://modooilbo.com/about/): 모두일보 소개
 - [윤리강령](https://modooilbo.com/ethics/): 편집·취재 윤리 원칙

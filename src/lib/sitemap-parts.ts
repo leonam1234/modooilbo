@@ -1,10 +1,11 @@
 import { CATEGORIES, BIZ_CATEGORIES } from "./categories";
 import { ALL_ARTICLES } from "./news";
-import { extraPageNumbers, pageHref } from "./paginate";
+import { pageHref } from "./paginate";
 import { getByCategory } from "./queries";
 import { REPORTERS, REPORTER_INDEXABLE } from "./reporters";
 import { SITE } from "./site";
 import { EDITORIAL_SERIES } from "./editorial-series";
+import { TOPIC_HUBS, getArticlesByTopic } from "./topics";
 import { isSearchHidden } from "./visibility";
 
 /**
@@ -74,6 +75,7 @@ export const STATIC_PATHS = [
   "/terms",
   "/privacy",
   "/series",
+  "/topic",
 ] as const;
 
 export type Entry = { loc: string; lastmod?: Date; changefreq?: string; priority?: number };
@@ -100,18 +102,17 @@ export function pageEntries(): Entry[] {
     };
   });
 
-  const categories: Entry[] = [...CATEGORIES, ...BIZ_CATEGORIES].flatMap((c) => {
+  const categories: Entry[] = [...CATEGORIES, ...BIZ_CATEGORIES].map((c) => {
     const list = getByCategory(c.slug);
     const lastmod = latest(list);
-    const base = `/${c.slug}/`;
-    // 1페이지 + 실제로 존재하는 2페이지 이상까지 모두 싣는다 — 목록을 나눈 뒤 뒷페이지가
-    // 사이트맵에서 빠지면 과거 기사로 가는 크롤링 경로가 끊긴다.
-    return [1, ...extraPageNumbers(list.length)].map((p) => ({
-      loc: `${SITE.url}${pageHref(base, p)}`,
-      lastmod,
-      changefreq: p === 1 ? "hourly" : "weekly",
-      priority: p === 1 ? 0.8 : 0.4,
-    }));
+    // 사이트맵에는 1페이지(정본 허브)만 등재해 크롤 예산을 최신 기사와 핵심 허브에 집중시킨다.
+    // 2페이지 이상 아카이브는 페이지 내 <Pagination> 링크로 자연 탐색한다.
+    return {
+      loc: `${SITE.url}${pageHref(`/${c.slug}/`, 1)}`,
+      ...(lastmod ? { lastmod } : {}),
+      changefreq: "hourly",
+      priority: 0.8,
+    };
   });
 
   // 기자 프로필(2026-08-14 실명 체제 전환과 함께 등재).
@@ -119,19 +120,28 @@ export function pageEntries(): Entry[] {
   // ⚠️ REPORTER_INDEXABLE 로 함께 게이트한다 — 스위치를 되돌렸을 때 noindex 페이지가
   //    사이트맵에 남아 있으면 검색엔진에 모순된 신호를 준다(그 드리프트를 구조적으로 차단).
   const reporters: Entry[] = REPORTER_INDEXABLE
-    ? REPORTERS.flatMap((r) => {
+    ? REPORTERS.map((r) => {
         const list = ALL_ARTICLES.filter((a) => a.author.name === r.name);
         const lastmod = latest(list);
-        const base = `/reporter/${r.slug}/`;
-        // 카테고리와 같은 규약 — 1페이지 + 실존하는 2페이지 이상 전부(뒷페이지 크롤 경로 유지).
-        return [1, ...extraPageNumbers(list.length)].map((p) => ({
-          loc: `${SITE.url}${pageHref(base, p)}`,
-          lastmod,
-          changefreq: p === 1 ? "daily" : "weekly",
-          priority: p === 1 ? 0.6 : 0.3,
-        }));
+        return {
+          loc: `${SITE.url}${pageHref(`/reporter/${r.slug}/`, 1)}`,
+          ...(lastmod ? { lastmod } : {}),
+          changefreq: "daily",
+          priority: 0.6,
+        };
       })
     : [];
+
+  const topicPages: Entry[] = TOPIC_HUBS.map((hub) => {
+    const list = getArticlesByTopic(hub.slug);
+    const lastmod = latest(list);
+    return {
+      loc: `${SITE.url}/topic/${hub.slug}/`,
+      ...(lastmod ? { lastmod } : {}),
+      changefreq: "daily",
+      priority: 0.75,
+    };
+  });
 
   const seriesPages: Entry[] = EDITORIAL_SERIES.flatMap((series) => {
     const list = ALL_ARTICLES.filter((article) => article.series === series.slug);
@@ -144,7 +154,7 @@ export function pageEntries(): Entry[] {
     }];
   });
 
-  return [...statics, ...categories, ...reporters, ...seriesPages];
+  return [...statics, ...categories, ...topicPages, ...reporters, ...seriesPages];
 }
 
 export function articleEntries(period: string): Entry[] {
