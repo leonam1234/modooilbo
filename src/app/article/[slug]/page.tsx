@@ -327,6 +327,7 @@ export default async function ArticlePage({
                 alt={article.imageAlt ?? article.imageCaption ?? article.title}
                 fill
                 priority
+                fetchPriority="high"
                 sizes="(max-width:1024px) 100vw, 66vw"
                 unoptimized
                 className="object-cover animate-kenburns"

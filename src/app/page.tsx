@@ -13,6 +13,7 @@ import { Reveal } from "@/components/Reveal";
 import JsonLd from "@/components/JsonLd";
 import { PortalMeta } from "@/components/PortalMeta";
 import { SITE, SITE_DESCRIPTION, DEFAULT_OG_IMAGE } from "@/lib/site";
+import { TOPIC_HUBS } from "@/lib/topics";
 
 // 홈 이름값 단일화: 사이트 이름은 어디서나 "모두일보"만. 슬로건은 소셜 설명에서만 사용.
 const HOME_DESCRIPTION =
@@ -160,6 +161,34 @@ export default function Home() {
       {/* 기업 데이터 뉴스(사업 축) — 히어로 직후, 종합뉴스 섹션들 위에 2열로 노출.
           사업 메뉴 6개 전부 노출: 기사 있는 카테고리(정부지원금)는 실제 카드, 나머지는 '준비 중' 카드. */}
       <BizSectionGroup />
+
+      {/* 핵심 주제 허브 1-hop 바로가기 — 홈에서 주요 검색 허브로 직접 내부링크를 연결한다. */}
+      <section className="container-page pt-8" aria-label="핵심 주제 허브">
+        <div className="rounded-xl border border-ink-200/90 bg-ink-50/70 px-5 py-4 dark:border-ink-800 dark:bg-ink-900/60">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h2 className="font-headline text-sm font-extrabold text-ink-900 dark:text-white">
+              핵심 주제 허브
+            </h2>
+            <Link
+              href="/topic/"
+              className="text-xs font-semibold text-signal-600 hover:underline dark:text-signal-400"
+            >
+              전체 16개 주제 보기 →
+            </Link>
+          </div>
+          <div className="mt-3 flex flex-wrap gap-2">
+            {TOPIC_HUBS.slice(0, 8).map((hub) => (
+              <Link
+                key={hub.slug}
+                href={`/topic/${hub.slug}/`}
+                className="rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold text-ink-700 ring-1 ring-ink-200 transition-colors hover:bg-signal-50 hover:text-signal-700 hover:ring-signal-400 dark:bg-ink-800 dark:text-ink-200 dark:ring-ink-700 dark:hover:text-signal-400"
+              >
+                {hub.name}
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
 
       {/* 광고(AdSense 수동 슬롯) — 기업데이터 축과 종합뉴스 축이 갈리는 자연스러운 구분점.
           홈 전체에 이 1개만. 고정 크기라 자리가 미리 잡혀 있어 섹션이 밀리지 않는다(AdSlot.tsx). */}
