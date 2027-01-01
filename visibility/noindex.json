@@ -1,35 +1,6 @@
 {
   "note": "검색에서만 빼는 기사 목록(주소·본문은 그대로). 하루 검토(scripts/visibility-review.mjs)가 채운다. 되돌리기 = 줄 삭제 뒤 배포. slug = 기사 파일 이름(.md 뺀 것). 근거: wiki/decisions/0008.",
-  "slugs": {
-    "2026-08-14-unesco-esd-session-proposals-aug31-2026": {
-      "at": "2026-12-05",
-      "category": "world"
-    },
-    "2026-08-14-us-july-ppi-flat-goods-down-services-up-2026": {
-      "at": "2026-12-05",
-      "category": "world"
-    },
-    "2026-07-25-kt-lotte-baseball-jul24": {
-      "at": "2026-12-06",
-      "category": "sports"
-    },
-    "2026-08-13-hanwha-doosan-heo-inseo-10th-double-4-3": {
-      "at": "2026-12-06",
-      "category": "sports"
-    },
-    "2026-08-13-ssg-lotte-choi-jihoon-9-1": {
-      "at": "2026-12-06",
-      "category": "sports"
-    },
-    "2026-08-14-nc-kt-kim-joo-won-home-run-6-5": {
-      "at": "2026-12-06",
-      "category": "sports"
-    },
-    "2026-08-14-samsung-kia-kang-minho-sacrifice-fly-9-8": {
-      "at": "2026-12-06",
-      "category": "sports"
-    }
-  },
+  "slugs": {},
   "restored": {
     "2026-08-15-canada-manufacturing-sales-june-up-0-1-2026": "2026-12-05",
     "2026-08-15-canada-wholesale-sales-june-up-2-8-2026": "2026-12-05",
@@ -83,6 +54,13 @@
     "2026-08-30-abs-household-spending-jul-2026": "2026-12-13",
     "2026-08-30-abs-regional-population-age-sex-2025": "2026-12-13",
     "2026-08-31-us-july-personal-income-pce-prices-2026": "2026-12-13",
-    "2026-08-15-nc-lotte-ninth-inning-9-8": "2026-12-13"
+    "2026-08-15-nc-lotte-ninth-inning-9-8": "2026-12-13",
+    "2026-08-14-unesco-esd-session-proposals-aug31-2026": "2027-01-01",
+    "2026-08-14-us-july-ppi-flat-goods-down-services-up-2026": "2027-01-01",
+    "2026-07-25-kt-lotte-baseball-jul24": "2027-01-01",
+    "2026-08-13-hanwha-doosan-heo-inseo-10th-double-4-3": "2027-01-01",
+    "2026-08-13-ssg-lotte-choi-jihoon-9-1": "2027-01-01",
+    "2026-08-14-nc-kt-kim-joo-won-home-run-6-5": "2027-01-01",
+    "2026-08-14-samsung-kia-kang-minho-sacrifice-fly-9-8": "2027-01-01"
   }
 }
